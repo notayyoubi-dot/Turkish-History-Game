@@ -55,8 +55,9 @@
       color: var(--text);
     }
     .pill.live { border-color: rgba(52, 211, 153, 0.5); color: var(--ok); }
+    .pill.err { border-color: rgba(248, 113, 113, 0.6); color: var(--bad); }
     .scores { display: flex; gap: 8px; flex-wrap: wrap; }
-    main { max-width: 920px; margin: 28px auto; padding: 0 16px 64px; }
+    main { max-width: 960px; margin: 28px auto; padding: 0 16px 64px; }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -171,15 +172,21 @@
       font-weight: 700;
       white-space: pre-line;
     }
-    .study-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 16px; }
+    .study-toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 14px; }
+    .study-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 14px; }
     .study-card {
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
-    .study-card.done { border-color: rgba(52, 211, 153, 0.5); }
-    .study-card ul { margin: 8px 0 12px; padding-left: 18px; color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
+    .study-card.done { border-color: rgba(52, 211, 153, 0.55); }
+    .study-card h3 { color: var(--cyan); font-size: 1rem; }
+    .study-card ul { margin: 8px 0 14px; padding-left: 18px; color: var(--text); font-size: 0.88rem; line-height: 1.55; }
+    .study-card li { margin-bottom: 5px; }
     .hidden { display: none; }
     .wager-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 12px; }
     ol.standings { padding-left: 22px; line-height: 1.9; font-size: 1.06rem; }
@@ -206,7 +213,7 @@
         </button>
         <button id="modeStudyBtn" class="mode-btn" type="button">
           Summary Study
-          <div class="muted" style="font-weight:500;font-size:0.8rem;margin-top:2px;">Haliç slide cheat sheets &amp; checkpoints</div>
+          <div class="muted" style="font-weight:500;font-size:0.8rem;margin-top:2px;">Exam-grade Haliç notes &amp; checkpoints</div>
         </button>
       </div>
 
@@ -253,6 +260,10 @@
       </div>
 
       <div id="studyLobby" class="hidden">
+        <div class="study-toolbar">
+          <input id="studySearch" placeholder="Filter by treaty, date, front, congress, or reform..." style="max-width:380px;" />
+          <span id="studyProgress" class="pill">0 / 8 Studied</span>
+        </div>
         <div class="study-grid" id="studyGrid"></div>
       </div>
     </section>
@@ -284,8 +295,7 @@
 
   <script src="questions.js"></script>
   <script>
-    // Paste your Ably Root API key inside the quotes below:
-    const ABLY_KEY = "N8Z6xA.pft-Sg:-YqtrZ4Fm8G_JnQPEQrkebmFiBiVZVr-c0YOsfs_niQ";
+    const ABLY_KEY = "N8Z6xA.pft-Sg:-YqtrZ4Fm8G_JnQPEQrkebmFiBiVZr-c0YOsfs_niQ";
 
     const BANK = window.MIRACLE_TRIVIA_BANK || { mcq: [], typeIn: [], bluff: [], finalWagers: [] };
     const COUNTS = { mcq: 6, typeIn: 4, bluff: 3 };
@@ -293,43 +303,79 @@
 
     const STUDY_SUMMARIES = [
       {
-        topic: "1. WWI & Ottoman Entry (1914–1918)",
+        topic: "1. WWI Entry & Fronts (1914–1918)",
         points: [
-          "Goeben & Breslau → Yavuz & Midilli (10 Aug 1914); Sevastopol raid (12 Nov 1914).",
-          "Fronts: Caucasus (Sarıkamış), Çanakkale/Gallipoli (18 Mar 1915 naval win), Iraq (Kutü'l-Amara), Sinai/Canal, Palestine/Syria.",
-          "Brest-Litovsk (3 Mar 1918) returned Kars, Ardahan, and Batum (Elviye-i Selâse)."
+          "SMS Goeben & Breslau pursued by British navy → renamed Yavuz & Midilli (10 Aug 1914); Black Sea raid on Sevastopol (12 Nov 1914).",
+          "Enver Pasha led the Caucasus front (Sarıkamış disaster, winter 1914–15); Russia later withdrew after the 1917 Bolshevik Revolution.",
+          "Çanakkale / Gallipoli (1915): 18 Mar naval victory + land defense; Mustafa Kemal at Conkbayırı & Anafartalar.",
+          "Other fronts: Iraq (Kutü'l-Amara siege win), Sinai/Suez Canal (Cemal Pasha), Palestine/Syria, plus armistice fronts (Galicia, Macedonia, Romania).",
+          "Treaty of Brest-Litovsk (3 Mar 1918): Bolshevik Russia returned Kars, Ardahan, and Batum (Elviye-i Selâse)."
         ]
       },
       {
         topic: "2. Secret Treaties & Mudros",
         points: [
-          "Sykes-Picot (1916) & Saint-Jean-de-Maurienne (1917); exposed by Bolsheviks (24 Nov 1917).",
-          "Armistice of Mudros (30 Oct 1918, 25 articles, HMS Agamemnon): Art. 7 strategic occupations; Art. 24 six eastern provinces.",
-          "Paris Peace Conference (18 Jan 1919) shifted İzmir to Greece; landing on 15 May 1919."
+          "Secret wartime partition deals: Constantinople Agreement (1915), London (1915), Sykes-Picot (1916), Saint-Jean-de-Maurienne (1917).",
+          "Bolsheviks published the secret treaties (Nov 1917); US Wilson Principles (Jan 1918) emphasized self-determination & open diplomacy.",
+          "Armistice of Mudros (30 Oct 1918, 25 articles, signed aboard HMS Agamemnon by Rauf Bey):",
+          "• Article 7: Allied right to occupy any strategic point if security was threatened.",
+          "• Article 24: Intervention rights in the 'Six Provinces' (Vilâyet-i Sitte: Erzurum, Van, Bitlis, Harput/Elazığ, Diyarbakır, Sivas)."
         ]
       },
       {
-        topic: "3. Congresses & Misak-ı Millî",
+        topic: "3. Occupations & Resistance Societies",
         points: [
-          "Samsun landing (19 May 1919) → Amasya Circular → Erzurum (Heyet-i Temsiliye) → Sivas Congress.",
-          "Last Ottoman Chamber adopted Misak-ı Millî; British occupied Istanbul (16 Mar 1920).",
-          "TBMM opened in Ankara (23 Apr 1920), chaired by Şerif Bey; Rıfat Börekçi counter-fatwa."
+          "Paris Peace Conference (18 Jan 1919): Western Anatolia/İzmir shifted from Italy to Greece.",
+          "Greek landing at İzmir (15 May 1919) sparked Hasan Tahsin's shot and nationwide rallies (Sultanahmet, Fatih, Kastamonu).",
+          "Regional defense groups (Müdafaa-i Hukuk) & armed militias (Kuva-yı Milliye) formed to block partition and minority separatist groups."
         ]
       },
       {
-        topic: "4. Fronts, Sakarya & Great Offensive",
+        topic: "4. Congresses & National Pact (Misak-ı Millî)",
         points: [
-          "East: Kâzım Karabekir → Treaty of Gümrü (first TBMM treaty) & Treaty of Kars.",
-          "South: Kuva-yı Milliye, Sütçü İmam, Antep (Gazi), Maraş (Kahraman), Urfa (Şanlı) → Ankara Agreement (1921).",
-          "West: 1st & 2nd İnönü, Tekâlif-i Milliye (Aug 1921), Sakarya (Gazi & Marshal), Great Offensive (26 Aug 1922), İzmir (9 Sep 1922)."
+          "Mustafa Kemal landed at Samsun (19 May 1919) as 9th Army Inspector; Havza Circular urged protests.",
+          "Amasya Circular (22 Jun 1919): Declared independence & nation's resolve in danger; called Sivas Congress.",
+          "Erzurum Congress (Jul–Aug 1919): Borders indivisible; mandatery rule rejected; created Representative Committee (Heyet-i Temsiliye).",
+          "Sivas Congress (Sep 1919): Unified all defense societies; Amasya Protocol (Oct 1919) forced Istanbul to accept elections.",
+          "Last Ottoman Chamber adopted Misak-ı Millî (28 Jan 1920); Allies formally occupied Istanbul (16 Mar 1920)."
         ]
       },
       {
-        topic: "5. Mudanya, Lausanne & Montreux",
+        topic: "5. TBMM & Internal Uprisings",
         points: [
-          "Armistice of Mudanya (11 Oct 1922) freed Eastern Thrace; Sultanate abolished (1 Nov 1922).",
-          "Treaty of Lausanne (24 Jul 1923, 143 articles); Istanbul evacuated (6 Oct 1923).",
-          "Montreux Convention (1936) resolved Turkish Straits sovereignty."
+          "Grand National Assembly (TBMM) opened in Ankara (23 Apr 1920), oldest member Şerif Bey presiding; separation of powers not yet enacted.",
+          "Dâmât Ferit & Dürrizade Abdullah issued fatwas against Kuva-yı Milliye; Ankara Mufti Rıfat Börekçi issued the counter-fatwa.",
+          "Treaty of Sèvres (10 Aug 1920): Never ratified by TBMM; partitioned Anatolia and left a tiny rump state.",
+          "Internal revolts (Anzavur, Kuva-yı İnzibatiye, Çerkez Ethem) suppressed via İstiklâl Mahkemeleri (Independence Tribunals)."
+        ]
+      },
+      {
+        topic: "6. War of Independence Fronts",
+        points: [
+          "Eastern Front: Kâzım Karabekir defeated Armenian forces → Treaty of Gümrü (Dec 1920, first treaty signed by TBMM).",
+          "Southern Front: Local resistance & Kuva-yı Milliye in Antep (Gazi), Maraş (Kahraman), Urfa (Şanlı) → Ankara Agreement with France (Oct 1921).",
+          "Western Front (İsmet İnönü): 1st İnönü (Jan 1921) → London Conference & Moscow Treaty (USSR); 2nd İnönü (Mar–Apr 1921).",
+          "Kütahya-Eskişehir setback (Jul 1921) → Tekâlif-i Milliye orders (Aug 1921) → Sakarya Pitched Battle (23-day defense; Ghazi & Marshal titles).",
+          "Great Offensive (Büyük Taarruz, 26 Aug 1922) → Dumlupınar / Başkomutanlık → İzmir liberated (9 Sep 1922)."
+        ]
+      },
+      {
+        topic: "7. Mudanya, Lausanne & Straits",
+        points: [
+          "Armistice of Mudanya (11 Oct 1922): Ceasefire with Greece; Eastern Thrace & Edirne returned without fighting.",
+          "Sultanate abolished (1 Nov 1922), separating it from the Caliphate; Vahdettin departed on HMS Malaya.",
+          "Treaty of Lausanne (24 Jul 1923, 143 articles): Recognized modern borders, abolished capitulations, settled population exchange (établis exception for Istanbul Greeks), no war reparations.",
+          "Istanbul evacuated (6 Oct 1923); Republic proclaimed (29 Oct 1923); Caliphate abolished (3 Mar 1924).",
+          "Montreux Convention (20 Jul 1936): Replaced Lausanne Straits Commission; restored full Turkish sovereignty over Bosphorus & Dardanelles."
+        ]
+      },
+      {
+        topic: "8. Atatürk's Principles & Key Reforms",
+        points: [
+          "Six Principles (Altı Ok, 1937 constitutional amendment): Republicanism, Nationalism, Populism, Statism, Secularism (Laiklik), Reformism.",
+          "Political & Legal: Abolition of Caliphate (1924), 1924 Constitution, abolition of Tekke/Zaviye & hat law (1925), Swiss Civil Code (1926), women's suffrage (municipal 1930, parliamentary 1934).",
+          "Education & Culture: Tevhid-i Tedrisat (3 Mar 1924), New Turkish Alphabet (1 Nov 1928), Turkish Historical & Language Societies.",
+          "Economy: İzmir Economic Congress (1923), abolition of Aşar (tithe) tax (1925), Kabotaj Law (1926), First Five-Year Industrial Plan (1934)."
         ]
       }
     ];
@@ -363,12 +409,20 @@
 
     const studiedSet = new Set();
     function renderStudy() {
-      $("studyGrid").innerHTML = STUDY_SUMMARIES.map((s, idx) => {
-        const done = studiedSet.has(idx);
+      const q = norm($("studySearch")?.value || "");
+      const filtered = STUDY_SUMMARIES
+        .map((s, idx) => ({ ...s, idx }))
+        .filter(s => !q || norm(s.topic + " " + s.points.join(" ")).includes(q));
+
+      $("studyProgress").textContent = `${studiedSet.size} / ${STUDY_SUMMARIES.length} Studied`;
+      $("studyGrid").innerHTML = filtered.map(s => {
+        const done = studiedSet.has(s.idx);
         return `<div class="study-card ${done ? "done" : ""}">
-          <h3>${esc(s.topic)}</h3>
-          <ul>${s.points.map(pt => `<li>${esc(pt)}</li>`).join("")}</ul>
-          <button class="secondary" type="button" onclick="toggleStudied(${idx})">${done ? "Studied ✓" : "Mark Studied"}</button>
+          <div>
+            <h3>${esc(s.topic)}</h3>
+            <ul>${s.points.map(pt => `<li>${esc(pt)}</li>`).join("")}</ul>
+          </div>
+          <button class="secondary" type="button" onclick="toggleStudied(${s.idx})">${done ? "Studied ✓" : "Mark Studied"}</button>
         </div>`;
       }).join("");
     }
@@ -376,6 +430,7 @@
       if (studiedSet.has(idx)) studiedSet.delete(idx); else studiedSet.add(idx);
       renderStudy();
     };
+    $("studySearch").addEventListener("input", renderStudy);
     renderStudy();
 
     $("modeTriviaBtn").onclick = () => {
@@ -438,13 +493,19 @@
       bc = new BroadcastChannel("atlas-room-" + code);
       bc.onmessage = e => ingest(e.data);
 
-      if (ABLY_KEY && ABLY_KEY !== "PASTE_YOUR_ABLY_ROOT_KEY_HERE" && typeof Ably !== "undefined") {
+      if (ABLY_KEY && typeof Ably !== "undefined") {
         const client = new Ably.Realtime({ key: ABLY_KEY, clientId: myId });
         ablyChannel = client.channels.get("atlas-trivia-" + code.toLowerCase());
         ablyChannel.subscribe(msg => ingest(msg.data));
         client.connection.on("connected", () => {
           $("connBadge").textContent = isHost ? "HOST · GLOBAL" : "ONLINE · GLOBAL";
+          $("connBadge").classList.remove("err");
           $("connBadge").classList.add("live");
+        });
+        client.connection.on("failed", err => {
+          $("connBadge").textContent = "ABLY ERR";
+          $("connBadge").classList.add("err");
+          $("lobbyStatus").textContent = "Ably failed: " + (err?.reason?.message || "check API key");
         });
       } else {
         $("connBadge").textContent = isHost ? "HOST · LOCAL" : "ONLINE · LOCAL";
@@ -499,7 +560,7 @@
       if (!code) return;
       connectRoom(code);
       $("lobbyStatus").textContent = `Joining ${code}...`;
-      setTimeout(() => send("HOST", { type: "join", name: myName }), 350);
+      setTimeout(() => send("*", { type: "join", name: myName }), 450);
     };
 
     function handleHost(senderId, msg) {
@@ -533,6 +594,7 @@
         $("lobbyStatus").textContent = "Room is full (4/4).";
       } else if (msg.type === "roster") {
         players = msg.players;
+        $("lobbyStatus").textContent = `Connected to room ${roomCode} (${Object.keys(players).length}/${MAX_PLAYERS} players).`;
         renderScoresAndRoster();
       } else if (msg.type === "start") {
         players = msg.players;
@@ -680,7 +742,7 @@
       Array.from($("stageBody").querySelectorAll("button,input,textarea")).forEach(el => (el.disabled = true));
       $("feedback").textContent = "Answer locked. Waiting for timer or remaining players...";
       if (isHost) handleHost(myId, { type: "submit", payload });
-      else send("HOST", { type: "submit", payload });
+      else send("*", { type: "submit", payload });
     }
 
     function checkAllSubmitted() {
@@ -749,7 +811,7 @@
           grid.querySelectorAll("button").forEach(b => (b.disabled = true));
           $("feedback").textContent = "Pick locked.";
           if (isHost) handleHost(myId, { type: "bluffPick", choice: c });
-          else send("HOST", { type: "bluffPick", choice: c });
+          else send("*", { type: "bluffPick", choice: c });
         };
         grid.appendChild(btn);
       });
