@@ -4,7 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ATLAS // MIRCALE — Haliç Trivia & Study</title>
-  <script src="https://cdn.ably.com/lib/ably.min-2.js"></script>
+  <!-- Firebase free-tier realtime transport (replace the config values below). -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
   <style>
     :root {
       --bg: #05070C;
@@ -204,7 +207,7 @@
   <main>
     <section id="lobbyCard" class="card">
       <h2>Party Lobby</h2>
-      <p class="muted">Single global room code powered by Ably Realtime (free tier, no credit card).</p>
+      <p class="muted">Create a room and play live with friends using Firebase Realtime Database.</p>
 
       <div class="mode-switch">
         <button id="modeTriviaBtn" class="mode-btn active" type="button">
@@ -295,7 +298,18 @@
 
   <script src="questions.js"></script>
   <script>
-    const ABLY_KEY = "N8Z6xA._lSbHw:DGv9stpzGm7yR1QprJkjD1xLjxR8tMIkrHevtF68OJ0";
+    // Firebase web config is intended to be public. Never put an Ably/API secret here.
+    // Create a Firebase project and paste its Web App config below.
+    const FIREBASE_CONFIG = {
+      apiKey: "AIzaSyAib-1tD57yInfg2X9IKUTapOiJ7OFtLSU",
+      authDomain: "room-website-4e3dd.firebaseapp.com",
+      databaseURL: "https://room-website-4e3dd-default-rtdb.europe-west1.firebasedatabase.app",
+      projectId: "room-website-4e3dd",
+      storageBucket: "room-website-4e3dd.firebasestorage.app",
+      messagingSenderId: "1021525498914",
+      appId: "1:1021525498914:web:ad4db133a5d94448a67e7b",
+      measurementId: "G-XV00HCZDFV"
+    };
 
     const BANK = window.MIRACLE_TRIVIA_BANK || { mcq: [], typeIn: [], bluff: [], finalWagers: [] };
     const COUNTS = { mcq: 6, typeIn: 4, bluff: 3 };
@@ -390,8 +404,9 @@
     let roomCode = "";
     let roundDurationSec = 25;
 
-    let ablyChannel = null;
-    let bc = null;
+    let roomEventsRef = null;
+    let roomReady = Promise.resolve(null);
+    let bc = null; // same-device fallback only when Firebase is not configured
     const seenIds = new Set();
 
     let players = {};
@@ -457,7 +472,7 @@
 
     function makeCode() {
       const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-      return Array.from({ length: 4 }, () => chars[Math.floor(Math.random() * chars.length)]).join("");
+      return Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join("");
     }
 
     function buildRandomTimeline() {
@@ -465,6 +480,7 @@
       const typeIn = pickRandom(BANK.typeIn, COUNTS.typeIn);
       const bluff = pickRandom(BANK.bluff, COUNTS.bluff);
       const wager = pickRandom(BANK.finalWagers, 1)[0];
+      if (!mcq.length || !typeIn.length || !bluff.length || !wager) return [];
       return [
         ...mcq.map((item, i) => ({ type: "mcq", index: i, total: mcq.length, data: item })),
         ...typeIn.map((item, i) => ({ type: "typeIn", index: i, total: typeIn.length, data: item })),
@@ -487,30 +503,56 @@
       }
     }
 
+    function firebaseConfigured() {
+      return FIREBASE_CONFIG.apiKey && !FIREBASE_CONFIG.apiKey.startsWith("PASTE_") &&
+        FIREBASE_CONFIG.projectId && FIREBASE_CONFIG.projectId !== "YOUR_PROJECT_ID" &&
+        FIREBASE_CONFIG.appId && !FIREBASE_CONFIG.appId.startsWith("PASTE_");
+    }
+
     function connectRoom(code) {
       roomCode = code;
-      if (bc) bc.close();
-      bc = new BroadcastChannel("atlas-room-" + code);
-      bc.onmessage = e => ingest(e.data);
+      if (bc) { bc.close(); bc = null; }
+      roomEventsRef = null;
 
-      if (ABLY_KEY && typeof Ably !== "undefined") {
-        const client = new Ably.Realtime({ key: ABLY_KEY, clientId: myId });
-        ablyChannel = client.channels.get("atlas-trivia-" + code.toLowerCase());
-        ablyChannel.subscribe(msg => ingest(msg.data));
-        client.connection.on("connected", () => {
-          $("connBadge").textContent = isHost ? "HOST · GLOBAL" : "ONLINE · GLOBAL";
+      if (!firebaseConfigured()) {
+        // Useful for testing on one device, but this cannot connect friends remotely.
+        bc = new BroadcastChannel("atlas-room-" + code);
+        bc.onmessage = e => ingest(e.data);
+        $("connBadge").textContent = "LOCAL ONLY";
+        $("connBadge").classList.remove("err");
+        $("connBadge").classList.add("live");
+        $("lobbyStatus").textContent = "Firebase is not configured yet. Local testing only — add your Firebase web config to enable friends online.";
+        roomReady = Promise.resolve(null);
+        return roomReady;
+      }
+
+      $("connBadge").textContent = "CONNECTING…";
+      $("connBadge").classList.remove("live", "err");
+
+      roomReady = (async () => {
+        try {
+          if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+          await firebase.auth().signInAnonymously();
+          const ref = firebase.database().ref("rooms/" + code.toUpperCase() + "/events");
+          roomEventsRef = ref;
+          ref.limitToLast(250).on("child_added", snap => ingest(snap.val()), err => {
+            $("connBadge").textContent = "CONNECTION ERROR";
+            $("connBadge").classList.add("err");
+            $("lobbyStatus").textContent = "Firebase database error: " + err.message;
+          });
+          $("connBadge").textContent = isHost ? "HOST · ONLINE" : "ONLINE";
           $("connBadge").classList.remove("err");
           $("connBadge").classList.add("live");
-        });
-        client.connection.on("failed", err => {
-          $("connBadge").textContent = "ABLY ERR";
+          return ref;
+        } catch (err) {
+          $("connBadge").textContent = "CONNECTION ERROR";
           $("connBadge").classList.add("err");
-          $("lobbyStatus").textContent = "Ably failed: " + (err?.reason?.message || "check API key");
-        });
-      } else {
-        $("connBadge").textContent = isHost ? "HOST · LOCAL" : "ONLINE · LOCAL";
-        $("connBadge").classList.add("live");
-      }
+          $("lobbyStatus").textContent = "Could not connect to Firebase: " + (err?.message || err);
+          throw err;
+        }
+      })();
+      roomReady.catch(() => {});
+      return roomReady;
     }
 
     function ingest(env) {
@@ -523,7 +565,13 @@
       const env = { id: myId + "_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6), sender: myId, target, msg };
       seenIds.add(env.id);
       if (bc) bc.postMessage(env);
-      if (ablyChannel) ablyChannel.publish("ev", env);
+      if (firebaseConfigured()) {
+        roomReady.then(ref => {
+          if (ref) return ref.push(env);
+        }).catch(err => {
+          $("lobbyStatus").textContent = "Message could not be sent: " + (err?.message || err);
+        });
+      }
       route(env);
     }
 
@@ -560,7 +608,8 @@
       if (!code) return;
       connectRoom(code);
       $("lobbyStatus").textContent = `Joining ${code}...`;
-      setTimeout(() => send("*", { type: "join", name: myName }), 450);
+      roomReady.then(() => send("*", { type: "join", name: myName }))
+        .catch(() => { $("lobbyStatus").textContent = "Could not join: check Firebase setup and database rules."; });
     };
 
     function handleHost(senderId, msg) {
@@ -637,6 +686,11 @@
       roundDurationSec = Math.max(10, Math.min(120, Number($("timerSecInput").value) || 25));
       for (const p of Object.values(players)) { p.score = 0; p.locked = false; }
       const deck = buildRandomTimeline();
+      if (!deck.length || !deck[deck.length - 1]?.data) {
+        $("lobbyStatus").textContent = "No trivia questions loaded. Make sure questions.js is beside index.html and contains mcq, typeIn, bluff, and finalWagers questions.";
+        return;
+      }
+      $("lobbyStatus").textContent = "Starting match…";
       const payload = { type: "start", players, timeline: deck, duration: roundDurationSec };
       send("*", payload);
       handleClient(payload);
