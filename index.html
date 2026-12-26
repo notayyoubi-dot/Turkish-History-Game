@@ -212,7 +212,7 @@
       <div class="mode-switch">
         <button id="modeTriviaBtn" class="mode-btn active" type="button">
           Trivia Party (Up to 4P)
-          <div class="muted" style="font-weight:500;font-size:0.8rem;margin-top:2px;">MCQ · Type-In · Bluff · Final Wager</div>
+          <div class="muted" style="font-weight:500;font-size:0.8rem;margin-top:2px;">MCQ · Bluff · Final Wager</div>
         </button>
         <button id="modeStudyBtn" class="mode-btn" type="button">
           Summary Study
@@ -311,8 +311,8 @@
       measurementId: "G-XV00HCZDFV"
     };
 
-    const BANK = window.MIRACLE_TRIVIA_BANK || { mcq: [], typeIn: [], bluff: [], finalWagers: [] };
-    const COUNTS = { mcq: 6, typeIn: 4, bluff: 3 };
+    const BANK = window.MIRACLE_TRIVIA_BANK || { mcq: [], bluff: [], finalWagers: [] };
+    const COUNTS = { mcq: 10, bluff: 5 };
     const MAX_PLAYERS = 4;
 
     const STUDY_SUMMARIES = [
@@ -477,13 +477,11 @@
 
     function buildRandomTimeline() {
       const mcq = pickRandom(BANK.mcq, COUNTS.mcq);
-      const typeIn = pickRandom(BANK.typeIn, COUNTS.typeIn);
       const bluff = pickRandom(BANK.bluff, COUNTS.bluff);
       const wager = pickRandom(BANK.finalWagers, 1)[0];
-      if (!mcq.length || !typeIn.length || !bluff.length || !wager) return [];
+      if (!mcq.length || !bluff.length || !wager) return [];
       return [
         ...mcq.map((item, i) => ({ type: "mcq", index: i, total: mcq.length, data: item })),
-        ...typeIn.map((item, i) => ({ type: "typeIn", index: i, total: typeIn.length, data: item })),
         ...bluff.map((item, i) => ({ type: "bluff", index: i, total: bluff.length, data: item })),
         { type: "finalWager", index: 0, total: 1, data: wager }
       ];
@@ -687,7 +685,7 @@
       for (const p of Object.values(players)) { p.score = 0; p.locked = false; }
       const deck = buildRandomTimeline();
       if (!deck.length || !deck[deck.length - 1]?.data) {
-        $("lobbyStatus").textContent = "No trivia questions loaded. Make sure questions.js is beside index.html and contains mcq, typeIn, bluff, and finalWagers questions.";
+        $("lobbyStatus").textContent = "Not enough trivia questions loaded. Make sure questions.js is beside index.html and contains mcq, bluff, and finalWagers questions.";
         return;
       }
       $("lobbyStatus").textContent = "Starting match…";
@@ -758,11 +756,6 @@
           grid.appendChild(btn);
         });
         body.appendChild(grid);
-      } else if (cur.type === "typeIn") {
-        $("roundLabel").textContent = `TYPE-IN · ${cur.index + 1}/${cur.total}`;
-        $("questionText").textContent = cur.data.q;
-        body.innerHTML = `<input id="typeAns" placeholder="Type your answer..." /><div class="row"><button id="sendType" type="button">Lock Answer</button></div>`;
-        $("sendType").onclick = () => lockAnswer({ text: $("typeAns").value });
       } else if (cur.type === "bluff") {
         $("roundLabel").textContent = `BLUFF · ${cur.index + 1}/${cur.total}`;
         $("questionText").textContent = cur.data.prompt;
@@ -814,12 +807,6 @@
       if (cur.type === "mcq") {
         for (const id of pids) if (roundSubmissions[id]?.choice === cur.data.answer) players[id].score += cur.data.points;
         finishRound(`Answer: ${cur.data.answer}`);
-      } else if (cur.type === "typeIn") {
-        for (const id of pids) {
-          const t = norm(roundSubmissions[id]?.text || "");
-          if (cur.data.accept.some(a => t.includes(norm(a)))) players[id].score += cur.data.points;
-        }
-        finishRound(`Accepted: ${cur.data.display}`);
       } else if (cur.type === "bluff") {
         bluffPhaseActive = true;
         roundBluffPicks = {};

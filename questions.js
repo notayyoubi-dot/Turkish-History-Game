@@ -1,141 +1,7268 @@
 window.MIRACLE_TRIVIA_BANK = {
-  mcq: [
-    // Image 1: Attendance, Exams & WWI Causes
-    { q: "According to the opening notices, which portal holds the official attendance records for Haliç classes?", options: ["OBS", "Haliç APP", "Haliç-X", "Moodle"], answer: "OBS", points: 100 },
-    { q: "Where are exam classroom lists (including student names) announced in the opening slides?", options: ["Haliç-X", "OBS", "YÖKAtlas", "Discord"], answer: "Haliç-X", points: 100 },
-    { q: "How long did World War I last in total months according to the Week 6 course notes?", options: ["51 months", "42 months", "60 months", "36 months"], answer: "51 months", points: 100 },
-    { q: "What was the most important underlying cause of WWI listed in the course slides?", options: ["Economic competition and colonial race", "Religious schism in Europe", "Collapse of the Romanov dynasty", "Opening of the Panama Canal"], answer: "Economic competition and colonial race", points: 100 },
-    { q: "Roughly how many times larger than the British Isles was Britain's colonial realm in the Week 6 notes?", options: ["104 times", "20 times", "50 times", "12 times"], answer: "104 times", points: 100 },
-    { q: "Which region caused a bitter conflict between France and Germany after 1870–71?", options: ["Alsace-Lorraine", "Schleswig-Holstein", "Bosnia-Herzegovina", "Silesia"], answer: "Alsace-Lorraine", points: 100 },
-    { q: "Which policy did Russia use to bring Balkan Slavic peoples under its influence against Austria-Hungary?", options: ["Pan-Slavism", "Mercantilism", "Isolationism", "Pan-Germanism"], answer: "Pan-Slavism", points: 100 },
-    { q: "Whose assassination in Sarajevo on 28 June 1914 sparked World War I?", options: ["Archduke Franz Ferdinand", "Kaiser Wilhelm II", "Tsar Nicholas II", "Prince Otto von Bismarck"], answer: "Archduke Franz Ferdinand", points: 100 },
-    { q: "Which side did Italy originally belong to in the pre-war alliance table shown in the notes?", options: ["Triple Alliance", "Triple Entente", "Balkan League", "Neutral Bloc"], answer: "Triple Alliance", points: 100 },
-
-    // Images 2–4 & 13–17: Ottoman Entry, Fronts, Gallipoli & Mudros
-    { q: "Which two German warships entered Ottoman waters and were renamed Yavuz and Midilli on 10 August 1914?", options: ["Goeben and Breslau", "Scharnhorst and Gneisenau", "Emden and Königsberg", "Agamemnon and Queen Elizabeth"], answer: "Goeben and Breslau", points: 100 },
-    { q: "Which Russian port did Yavuz and Midilli bombard on 12 November 1914, dragging the Ottoman Empire into war?", options: ["Sevastopol", "Odessa", "Batumi", "Novorossiysk"], answer: "Sevastopol", points: 100 },
-    { q: "On 14 November 1914, who declared 'Great Jihad' as Sultan and Caliph?", options: ["Sultan Mehmed Reşad (V)", "Sultan Abdulhamid II", "Sultan Mehmed Vahdeddin", "Caliph Abdülmecid II"], answer: "Sultan Mehmed Reşad (V)", points: 100 },
-    { q: "Which Ottoman commander led the disastrous Sarıkamış Operation on the Caucasus Front in December 1914?", options: ["Enver Pasha", "Cemal Pasha", "Talat Pasha", "Kâzım Karabekir"], answer: "Enver Pasha", points: 100 },
-    { q: "On which date did the naval victory at Çanakkale / Gallipoli stop the British and French fleets?", options: ["18 March 1915", "25 April 1915", "9 January 1916", "30 October 1918"], answer: "18 March 1915", points: 100 },
-    { q: "Which British Naval Minister championed the plan to force the Dardanelles and capture Istanbul?", options: ["Winston Churchill", "Lloyd George", "Arthur Balfour", "Lord Curzon"], answer: "Winston Churchill", points: 100 },
-    { q: "Approximately how many total soldiers lost their lives on both sides in the Battle of Gallipoli?", options: ["250,000", "100,000", "500,000", "75,000"], answer: "250,000", points: 100 },
-    { q: "Which three territories known as Elviye-i Selâse were returned to Turkish control after Russia's exit?", options: ["Kars, Ardahan, and Batum", "Erzurum, Van, and Bitlis", "Mosul, Kirkuk, and Basra", "Adana, Mersin, and Antakya"], answer: "Kars, Ardahan, and Batum", points: 100 },
-    { q: "Which treaty on 3 March 1918 ended fighting on the Eastern Front after the Bolshevik Revolution?", options: ["Treaty of Brest-Litovsk", "Treaty of London", "Treaty of Kars", "Treaty of Lausanne"], answer: "Treaty of Brest-Litovsk", points: 100 },
-    { q: "Which Ottoman commander led the Canal Operation (Suez Canal front) after Britain annexed Egypt in 1914?", options: ["Cemal Pasha", "Enver Pasha", "Fevzi Çakmak", "Ali Fuat Cebesoy"], answer: "Cemal Pasha", points: 100 },
-    { q: "At Kutü'l-Amara on the Iraqi Front, Ottoman forces captured roughly 18,000 British troops under which commander?", options: ["General Townsend", "General Allenby", "Admiral Calthrope", "General Harington"], answer: "General Townsend", points: 100 },
-    { q: "How did the Ottoman Empire's surface area change from the start to the end of WWI in the Week 6 notes?", options: ["1,937,900 km² to 760,000 km²", "2,500,000 km² to 1,200,000 km²", "1,200,000 km² to 480,000 km²", "900,000 km² to 760,000 km²"], answer: "1,937,900 km² to 760,000 km²", points: 100 },
-
-    // Images 5–8 & 18–21: Secret Treaties, Wilson, Paris, Mudros & Occupations
-    { q: "Which article of the Armistice of Mudros gave the Allies the right to occupy any strategic point threatening their security?", options: ["Article 7", "Article 24", "Article 12", "Article 4"], answer: "Article 7", points: 100 },
-    { q: "How many total articles did the Armistice of Mudros (30 October 1918) consist of?", options: ["25 articles", "14 articles", "143 articles", "433 articles"], answer: "25 articles", points: 100 },
-    { q: "Who acted as moderator and British representative during the signing of the Armistice of Mudros?", options: ["Admiral Calthrope", "General Harington", "General Townsend", "Lloyd George"], answer: "Admiral Calthrope", points: 100 },
-    { q: "Which secret agreement (1916) divided Ottoman Arab lands and parts of eastern Anatolia between Britain, France, and Russia?", options: ["Sykes-Picot Agreement", "Treaty of Saint-Jean-de-Maurienne", "Treaty of London", "Treaty of Kars"], answer: "Sykes-Picot Agreement", points: 100 },
-    { q: "When did the new Bolshevik government in Russia make the Allied secret agreements public?", options: ["24 November 1917", "30 October 1918", "18 January 1919", "10 August 1920"], answer: "24 November 1917", points: 100 },
-    { q: "When did the Paris Peace Conference officially open to discuss post-WWI borders and Ottoman lands?", options: ["18 January 1919", "11 November 1918", "15 May 1919", "16 March 1920"], answer: "18 January 1919", points: 100 },
-    { q: "How many Allied warships had anchored off Dolmabahçe by 15 November 1918?", options: ["167", "122", "84", "210"], answer: "167", points: 100 },
-    { q: "Who was the editor-in-chief of Hukuk-ı Beşer (Osman Nevres Bey) who fired on the Greek flag bearer in İzmir on 15 May 1919?", options: ["Hasan Tahsin", "Rauf Orbay", "Şerif Bey", "Rıfat Börekçi"], answer: "Hasan Tahsin", points: 100 },
-
-    // Images 9–10 & 22–27: National Struggle, Congresses & Misak-ı Millî
-    { q: "By imperial decree on 30 April 1919, Mustafa Kemal Pasha was appointed Inspector of which army?", options: ["Ninth Army Troops", "Yıldırım Army Group", "Seventh Army", "First Army"], answer: "Ninth Army Troops", points: 100 },
-    { q: "Which document first declared that the nation's independence would be secured by the nation's own determination and introduced national sovereignty?", options: ["Amasya Circular", "Havza Circular", "Treaty of Kars", "Law of Fundamental Organisation"], answer: "Amasya Circular", points: 100 },
-    { q: "Which executive body of nine members (later expanded to 15) was formed at the Erzurum Congress?", options: ["Representative Committee (Heyet-i Temsiliye)", "Felah-ı Vatan Group", "Ahd-ı Millî Commission", "Saltanat Şurası"], answer: "Representative Committee (Heyet-i Temsiliye)", points: 100 },
-    { q: "Which single unified organization combined the Anatolia and Rumelia defense societies at the Sivas Congress?", options: ["Society for the Defence of Rights of Anatolia and Rumelia", "Committee of Union and Progress", "Ottoman Liberty Party", "Mudafaa-i Hukuk Cemiyeti of Istanbul"], answer: "Society for the Defence of Rights of Anatolia and Rumelia", points: 100 },
-    { q: "During the Amasya Talks (20–22 October 1919), who represented the Istanbul government?", options: ["Salih Pasha", "Damat Ferit Pasha", "Tevfik Pasha", "Ali Rıza Pasha"], answer: "Salih Pasha", points: 100 },
-    { q: "On 16 March 1920, what did the British do after the last Ottoman Chamber of Deputies adopted the National Pact?", options: ["Officially occupied Istanbul and exiled deputies to Malta", "Signed the Treaty of Lausanne", "Dissolved the 15th Corps", "Handed Hatay to Greece"], answer: "Officially occupied Istanbul and exiled deputies to Malta", points: 100 },
-
-    // Images 28–32: TBMM, Uprisings, Eastern, Southern & Thracian Fronts
-    { q: "Who chaired the opening session of the Grand National Assembly in Ankara on 23 April 1920 as its oldest member?", options: ["Şerif Bey", "Kâzım Karabekir", "İsmet İnönü", "Rauf Orbay"], answer: "Şerif Bey", points: 100 },
-    { q: "Under Law No. 3 of 2 May 1920, how many members formed the first Council of Executive Ministers?", options: ["11 members", "7 members", "15 members", "25 members"], answer: "11 members", points: 100 },
-    { q: "Who issued the counter-fatwa supporting the National Struggle as Mufti of Ankara?", options: ["Rıfat Börekçi", "Damat Ferit Pasha", "Ali Rıza Pasha", "Tevfik Pasha"], answer: "Rıfat Börekçi", points: 100 },
-    { q: "Which agreement was the first political treaty of the TBMM government and crossed the Mudros frontier?", options: ["Treaty of Alexandropol (Gümrü)", "Treaty of Kars", "Ankara Agreement", "Armistice of Mudanya"], answer: "Treaty of Alexandropol (Gümrü)", points: 100 },
-    { q: "Who led the resistance movement on the Thracian Front as commander of the 1st Corps?", options: ["Cafer Tayyar (Eğilmez) Bey", "Kılıç Ali Bey", "Ali Saip Bey", "Bekir Sami Bey"], answer: "Cafer Tayyar (Eğilmez) Bey", points: 100 },
-
-    // Images 33–39: Sèvres, İnönü, Sakarya & Great Offensive
-    { q: "How many articles did the Treaty of Sèvres (10 August 1920) contain?", options: ["433 articles", "143 articles", "25 articles", "14 articles"], answer: "433 articles", points: 100 },
-    { q: "Which constitution (Law of Fundamental Organisation) did the TBMM adopt on 20 January 1921 after the First Battle of İnönü?", options: ["Teşkilât-ı Esasiye Kanunu", "Kanun-ı Esasi", "Misak-ı Millî", "Mecelle"], answer: "Teşkilât-ı Esasiye Kanunu", points: 100 },
-    { q: "For how many days was Mustafa Kemal initially granted commander-in-chief authority on 5 August 1921?", options: ["91 days", "30 days", "180 days", "365 days"], answer: "91 days", points: 100 },
-    { q: "On 19 September 1921, which title and rank did the TBMM award Mustafa Kemal Pasha after the Battle of Sakarya?", options: ["Gazi and Marshal", "Grand Vizier and Pasha", "Caliph and General", "Sardar and Field Chief"], answer: "Gazi and Marshal", points: 100 },
-    { q: "On which date did the Great Offensive / Battle of the Commander-in-Chief begin in 1922?", options: ["26 August 1922", "23 August 1921", "9 September 1922", "11 October 1922"], answer: "26 August 1922", points: 100 },
-
-    // Images 40–42: Mudanya, Lausanne & Montreux
-    { q: "How many gendarmes was Turkey allowed to keep in Eastern Thrace under the Armistice of Mudanya?", options: ["8,000", "50,000", "15,000", "None"], answer: "8,000", points: 100 },
-    { q: "How many articles did the Treaty of Lausanne (24 July 1923) contain?", options: ["143 articles", "433 articles", "25 articles", "14 articles"], answer: "143 articles", points: 100 },
-    { q: "Which two territorial/straits questions remained unresolved after Lausanne and stayed on Turkey's agenda?", options: ["Mosul and Hatay (plus the Straits)", "Edirne and Kars", "Bursa and Konya", "Sinop and Trabzon"], answer: "Mosul and Hatay (plus the Straits)", points: 100 }
+  "mcq": [
+    {
+      "q": "Which of the following is NOT one of the results of the Armistice of Mudros signed on October 30, 1918?",
+      "options": [
+        "Leading to the use of all national resources by the Allied Powers",
+        "Preparing the ground for the Allied Powers to begin the occupation of Anatolia",
+        "Liquidation of the national army and navy",
+        "Collapse of the national economy due to war debts",
+        "Abolition of the sultanate and caliphate"
+      ],
+      "answer": "Abolition of the sultanate and caliphate",
+      "points": 100
+    },
+    {
+      "q": "When did Allied Powers start to occupy Anatolia?",
+      "options": [
+        "1914",
+        "1915",
+        "1918",
+        "1921",
+        "1925"
+      ],
+      "answer": "1918",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Mustafa Kemal Pasha's departure and duty to Samsun in 1919?",
+      "options": [
+        "He went as the 9th Army Corps Inspector.",
+        "Its official duty was to investigate conflicts between Muslims and Greeks.",
+        "He was granted broad powers in accordance with his official duty.",
+        "He personally brought the report he prepared at the end of his duty to Istanbul.",
+        "At the end of his duty, he prepared a report stating that Greek gangs were abusing Muslims."
+      ],
+      "answer": "He personally brought the report he prepared at the end of his duty to Istanbul.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following is the document that Mustafa Kemal Pasha published in Havza to protest the occupations and declare that rallies should be held to protect the integrity of the country?",
+      "options": [
+        "National Pact",
+        "Havza Circular",
+        "Amasya Circular",
+        "Representative Committee",
+        "National Obligation"
+      ],
+      "answer": "Havza Circular",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about the Amasya Circular is NOT correct?",
+      "options": [
+        "Instead of looking for regional solutions, a call was made for a national and central organization that would cover the whole country.",
+        "National will and national sovereignty were mentioned for the first time.",
+        "It was decided to hold congresses in Erzurum and Sivas.",
+        "It was announced that the societies in Anatolia and Rumelia were united.",
+        "It was emphasized that the Istanbul government could not fulfill its responsibility."
+      ],
+      "answer": "It was announced that the societies in Anatolia and Rumelia were united.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following is NOT a correct statement about the activities or purposes of the Allied Powers in the occupation of Anatolia?",
+      "options": [
+        "The Allied Powers made secret agreements to share Anatolia before the Armistice of Mudros.",
+        "They supported the activities of minorities to prepare the ground for occupation.",
+        "They made the Ottoman Empire sign the Armistice of Mudros and ensure its unconditional surrender.",
+        "They supported Association for Defence of National Rights, which were supporters of the national struggle with military and political terms.",
+        "They were against the national struggle by taking the sultanate and caliphate under tutelage in Istanbul."
+      ],
+      "answer": "They supported Association for Defence of National Rights, which were supporters of the national struggle with military and political terms.",
+      "points": 100
+    },
+    {
+      "q": "Which Anatolian region's political situation was NOT finalized by The Treaty of Lausanne?",
+      "options": [
+        "Western Anatolia",
+        "Eastern Anatolia",
+        "Southern Anatolia",
+        "Straits",
+        "Northern Anatolia"
+      ],
+      "answer": "Straits",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about the Turkish Grand National Assembly that opened on April 23, 1920?",
+      "options": [
+        "It was a parliament with extraordinary powers.",
+        "Since the country was under occupation, the deputies were determined without holding an election.",
+        "Its deputies were people from all segments of society with high levels of education.",
+        "The first president of the parliament was Mustafa Kemal Atatürk."
+      ],
+      "answer": "Since the country was under occupation, the deputies were determined without holding an election.",
+      "points": 100
+    },
+    {
+      "q": "What is NOT correct regarding Misak-ı Milli (The Pact of National Unity)?",
+      "options": [
+        "It defines the Turkey's national borders to defend.",
+        "It declares that whole Ottoman lands in three continents are to be defended.",
+        "It was prepared by Heyet-i Temsiliye (Council of Representatives).",
+        "It was signed also by The Ottoman Parliament.",
+        "It declares the foundation of Turkish Grand National Assembly."
+      ],
+      "answer": "It declares the foundation of Turkish Grand National Assembly.",
+      "points": 100
+    },
+    {
+      "q": "In which city Ottoman parliament was situated?",
+      "options": [
+        "İstanbul",
+        "Samsun",
+        "Ankara",
+        "İzmir",
+        "Sivas"
+      ],
+      "answer": "İstanbul",
+      "points": 100
+    },
+    {
+      "q": "What is CORRECT regarding the Treaty of Moscow?",
+      "options": [
+        "It declared the decisions of Erzurum Congress.",
+        "It declared the decisions of Sivas Congress.",
+        "It was signed with Soviet Union.",
+        "It was signed with France.",
+        "It listed the national obligations before Sakarya War."
+      ],
+      "answer": "It was signed with Soviet Union.",
+      "points": 100
+    },
+    {
+      "q": "Before which battle did Mustafa Kemal Pasha declare national obligation law (Tekalif-i Milliye)?",
+      "options": [
+        "The First Battle of İnönü",
+        "The Second Battle of İnönü",
+        "The Battle of Sakarya",
+        "The Great Offensive (The Battle of Commander-in-chief)",
+        "The Battle of Sarıkamış"
+      ],
+      "answer": "The Battle of Sakarya",
+      "points": 100
+    },
+    {
+      "q": "Which of the following wars was NOT fought against the Greeks during the War of Independence?",
+      "options": [
+        "I. Battle of İnönü",
+        "II. Battle of İnönü",
+        "Battle of Sakarya",
+        "Commander-in-Chief Square Battle",
+        "Sarıkamış Operation"
+      ],
+      "answer": "Sarıkamış Operation",
+      "points": 100
+    },
+    {
+      "q": "Which one is CORRECT regarding Turkish National Independence War?",
+      "options": [
+        "It lasted from 1920 till 1925.",
+        "Ottoman sultan was the leader of National Liberation Movement.",
+        "Modern Turkey was founded after this war.",
+        "İsmet İnönü was chosen as commander-in-chief before Sakarya Battle.",
+        "It was made before First World War."
+      ],
+      "answer": "Modern Turkey was founded after this war.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following is NOT one of the results of the Lausanne Peace Treaty?",
+      "options": [
+        "The end of the Ottoman Empire was officially accepted, and the new Turkish state was recognized internationally.",
+        "The military victory of the War of Independence also turned into a political success.",
+        "The Mosul Problem was resolved.",
+        "The National Pact has been realized to a large extent.",
+        "The legal basis for the reforms to be made has been prepared."
+      ],
+      "answer": "The Mosul Problem was resolved.",
+      "points": 100
+    },
+    {
+      "q": "Which one is CORRECT about The Treaty of Lausanne?",
+      "options": [
+        "It was signed on 23rd April 1920.",
+        "It was signed by Ottoman parliament.",
+        "It resolved fully Strait's issue.",
+        "Turkey agreed on paying Ottoman debts.",
+        "The negotiations period was very quick."
+      ],
+      "answer": "Turkey agreed on paying Ottoman debts.",
+      "points": 100
+    },
+    {
+      "q": "Which one is the international treaty which declares the end of First World War and signed between Ottoman Empire and Entente Powers in August 1920?",
+      "options": [
+        "The Armistice of Mudanya",
+        "The Treaty of Sèvres",
+        "The Treaty of Lausanne",
+        "The Treaty of Ankara",
+        "The Treaty of Kars"
+      ],
+      "answer": "The Treaty of Sèvres",
+      "points": 100
+    },
+    {
+      "q": "Which one is NOT among the cities occupied by Allied Powers?",
+      "options": [
+        "İstanbul",
+        "Musul",
+        "İskenderun",
+        "İzmir",
+        "Ankara"
+      ],
+      "answer": "Ankara",
+      "points": 100
+    },
+    {
+      "q": "Which nation occupied İzmir and West Anatolia?",
+      "options": [
+        "British",
+        "French",
+        "Italian",
+        "Greek",
+        "Bulgar"
+      ],
+      "answer": "Greek",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Armistice of Mudros (Oct 30, 1918)?",
+      "options": [
+        "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation."
+      ],
+      "answer": "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Havza Circular (May 1919)?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+        "It called for nationwide protest rallies and warned against minority violence."
+      ],
+      "answer": "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Amasya Circular (Jun 1919)?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It recognized the Treaty of Sèvres as binding on Anatolia.",
+        "It declared the independence of the nation at risk and called the Sivas Congress.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It recognized the Treaty of Sèvres as binding on Anatolia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Erzurum Congress (Jul–Aug 1919)?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+        "It declared borders indivisible, rejected mandates, and formed the Representative Committee.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Sivas Congress (Sep 1919)?",
+      "options": [
+        "It transferred Western Anatolia to Italian administration.",
+        "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It transferred Western Anatolia to Italian administration.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Amasya Protocol (Oct 1919)?",
+      "options": [
+        "It compelled the Istanbul government to accept elections for a new parliament.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It dissolved the Representative Committee permanently."
+      ],
+      "answer": "It dissolved the Representative Committee permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Misak-ı Millî (Jan 1920)?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It claimed full sovereignty over all former provinces in North Africa.",
+        "It defined indivisible national borders, economic independence, and minority rights."
+      ],
+      "answer": "It claimed full sovereignty over all former provinces in North Africa.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Opening of TBMM (Apr 23, 1920)?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It operated under the direct veto of the Allied High Commission.",
+        "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It operated under the direct veto of the Allied High Commission.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Treaty of Sèvres (Aug 1920)?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was ratified by the TBMM and implemented across all provinces.",
+        "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It was ratified by the TBMM and implemented across all provinces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Eastern Front & Gümrü (1920)?",
+      "options": [
+        "It was fought primarily against British naval forces in the Aegean.",
+        "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It was fought primarily against British naval forces in the Aegean.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Southern Front & Ankara (1921)?",
+      "options": [
+        "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ceded Hatay and Alexandretta permanently to Italy."
+      ],
+      "answer": "It ceded Hatay and Alexandretta permanently to Italy.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about First Battle of İnönü (Jan 1921)?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ended the War of Independence with the Lausanne Treaty.",
+        "It boosted morale, led to the London Conference, and preceded Soviet ties."
+      ],
+      "answer": "It ended the War of Independence with the Lausanne Treaty.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Second Battle of İnönü (Mar–Apr 1921)?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It resulted in the capture of Ankara by Greek forces.",
+        "It halted Greek advances toward Eskişehir and Afyon.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It resulted in the capture of Ankara by Greek forces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Tekâlif-i Millîye (Aug 1921)?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was issued by the Ottoman Sultan in Istanbul.",
+        "It mobilized supplies and transport before the Battle of Sakarya.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It was issued by the Ottoman Sultan in Istanbul.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Battle of Sakarya (Aug–Sep 1921)?",
+      "options": [
+        "It was fought on the Caucasian front against Tsarist Russia.",
+        "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It was fought on the Caucasian front against Tsarist Russia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Great Offensive & Dumlupınar (Aug 1922)?",
+      "options": [
+        "It broke Greek lines and culminated in the liberation of İzmir.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was an armistice signed without military engagement."
+      ],
+      "answer": "It was an armistice signed without military engagement.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Armistice of Mudanya (Oct 1922)?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It established the Mosul border in favor of TBMM.",
+        "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting."
+      ],
+      "answer": "It established the Mosul border in favor of TBMM.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Abolition of the Sultanate (Nov 1, 1922)?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It simultaneously abolished the Republic of Turkey.",
+        "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It simultaneously abolished the Republic of Turkey.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Treaty of Lausanne (Jul 1923)?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+        "It secured international recognition, abolished capitulations, and left Mosul for later talks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Tevhid-i Tedrisat (Mar 3, 1924)?",
+      "options": [
+        "It placed all universities under foreign mandate supervision.",
+        "It unified all schools under the Ministry of National Education.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It placed all universities under foreign mandate supervision.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Abolition of the Caliphate (Mar 3, 1924)?",
+      "options": [
+        "It reinforced secular republican sovereignty (Laiklik).",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred caliphal authority to the League of Nations."
+      ],
+      "answer": "It transferred caliphal authority to the League of Nations.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Turkish Civil Code (1926)?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It restored Sharia courts as the sole appellate authority.",
+        "It adapted secular family, marriage, and inheritance law modeled on Switzerland."
+      ],
+      "answer": "It restored Sharia courts as the sole appellate authority.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Kabotaj Law (1926)?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It granted foreign navies permanent cabotage rights in the Black Sea.",
+        "It reserved coastal shipping and port operations in Turkish waters for Turks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It granted foreign navies permanent cabotage rights in the Black Sea.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Alphabet & Language Reform (1928)?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It mandated Ottoman Persian script for all state decrees.",
+        "It adopted the phonetic Turkish Latin alphabet to raise literacy.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It mandated Ottoman Persian script for all state decrees.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Montreux Convention (1936)?",
+      "options": [
+        "It retained the international Straits Commission permanently.",
+        "It restored full Turkish sovereignty and fortification rights over the Straits.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It retained the international Straits Commission permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Altı Ok (1937)?",
+      "options": [
+        "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It included Monarchism and Colonialism as constitutional pillars."
+      ],
+      "answer": "It included Monarchism and Colonialism as constitutional pillars.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Armistice of Mudros (Oct 30, 1918) is NOT correct?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+        "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces."
+      ],
+      "answer": "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Havza Circular (May 1919) is NOT correct?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+        "It called for nationwide protest rallies and warned against minority violence.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Amasya Circular (Jun 1919) is NOT correct?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It recognized the Treaty of Sèvres as binding on Anatolia.",
+        "It declared the independence of the nation at risk and called the Sivas Congress.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It recognized the Treaty of Sèvres as binding on Anatolia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Erzurum Congress (Jul–Aug 1919) is NOT correct?",
+      "options": [
+        "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+        "It declared borders indivisible, rejected mandates, and formed the Representative Committee.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Sivas Congress (Sep 1919) is NOT correct?",
+      "options": [
+        "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred Western Anatolia to Italian administration."
+      ],
+      "answer": "It transferred Western Anatolia to Italian administration.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Amasya Protocol (Oct 1919) is NOT correct?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It dissolved the Representative Committee permanently.",
+        "It compelled the Istanbul government to accept elections for a new parliament."
+      ],
+      "answer": "It dissolved the Representative Committee permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Misak-ı Millî (Jan 1920) is NOT correct?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It claimed full sovereignty over all former provinces in North Africa.",
+        "It defined indivisible national borders, economic independence, and minority rights.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It claimed full sovereignty over all former provinces in North Africa.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Opening of TBMM (Apr 23, 1920) is NOT correct?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It operated under the direct veto of the Allied High Commission.",
+        "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It operated under the direct veto of the Allied High Commission.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Treaty of Sèvres (Aug 1920) is NOT correct?",
+      "options": [
+        "It was ratified by the TBMM and implemented across all provinces.",
+        "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It was ratified by the TBMM and implemented across all provinces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Eastern Front & Gümrü (1920) is NOT correct?",
+      "options": [
+        "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought primarily against British naval forces in the Aegean."
+      ],
+      "answer": "It was fought primarily against British naval forces in the Aegean.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Southern Front & Ankara (1921) is NOT correct?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ceded Hatay and Alexandretta permanently to Italy.",
+        "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa."
+      ],
+      "answer": "It ceded Hatay and Alexandretta permanently to Italy.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about First Battle of İnönü (Jan 1921) is NOT correct?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ended the War of Independence with the Lausanne Treaty.",
+        "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It ended the War of Independence with the Lausanne Treaty.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Second Battle of İnönü (Mar–Apr 1921) is NOT correct?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It resulted in the capture of Ankara by Greek forces.",
+        "It halted Greek advances toward Eskişehir and Afyon.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It resulted in the capture of Ankara by Greek forces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Tekâlif-i Millîye (Aug 1921) is NOT correct?",
+      "options": [
+        "It was issued by the Ottoman Sultan in Istanbul.",
+        "It mobilized supplies and transport before the Battle of Sakarya.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It was issued by the Ottoman Sultan in Istanbul.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Battle of Sakarya (Aug–Sep 1921) is NOT correct?",
+      "options": [
+        "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought on the Caucasian front against Tsarist Russia."
+      ],
+      "answer": "It was fought on the Caucasian front against Tsarist Russia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Great Offensive & Dumlupınar (Aug 1922) is NOT correct?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was an armistice signed without military engagement.",
+        "It broke Greek lines and culminated in the liberation of İzmir."
+      ],
+      "answer": "It was an armistice signed without military engagement.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Armistice of Mudanya (Oct 1922) is NOT correct?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It established the Mosul border in favor of TBMM.",
+        "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It established the Mosul border in favor of TBMM.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Abolition of the Sultanate (Nov 1, 1922) is NOT correct?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It simultaneously abolished the Republic of Turkey.",
+        "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It simultaneously abolished the Republic of Turkey.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Treaty of Lausanne (Jul 1923) is NOT correct?",
+      "options": [
+        "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+        "It secured international recognition, abolished capitulations, and left Mosul for later talks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Tevhid-i Tedrisat (Mar 3, 1924) is NOT correct?",
+      "options": [
+        "It unified all schools under the Ministry of National Education.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It placed all universities under foreign mandate supervision."
+      ],
+      "answer": "It placed all universities under foreign mandate supervision.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Abolition of the Caliphate (Mar 3, 1924) is NOT correct?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred caliphal authority to the League of Nations.",
+        "It reinforced secular republican sovereignty (Laiklik)."
+      ],
+      "answer": "It transferred caliphal authority to the League of Nations.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Turkish Civil Code (1926) is NOT correct?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It restored Sharia courts as the sole appellate authority.",
+        "It adapted secular family, marriage, and inheritance law modeled on Switzerland.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It restored Sharia courts as the sole appellate authority.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Kabotaj Law (1926) is NOT correct?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It granted foreign navies permanent cabotage rights in the Black Sea.",
+        "It reserved coastal shipping and port operations in Turkish waters for Turks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It granted foreign navies permanent cabotage rights in the Black Sea.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Alphabet & Language Reform (1928) is NOT correct?",
+      "options": [
+        "It mandated Ottoman Persian script for all state decrees.",
+        "It adopted the phonetic Turkish Latin alphabet to raise literacy.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It mandated Ottoman Persian script for all state decrees.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Montreux Convention (1936) is NOT correct?",
+      "options": [
+        "It restored full Turkish sovereignty and fortification rights over the Straits.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It retained the international Straits Commission permanently."
+      ],
+      "answer": "It retained the international Straits Commission permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Altı Ok (1937) is NOT correct?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It included Monarchism and Colonialism as constitutional pillars.",
+        "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism."
+      ],
+      "answer": "It included Monarchism and Colonialism as constitutional pillars.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Armistice of Mudros (Oct 30, 1918) is CORRECT?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces.",
+        "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Havza Circular (May 1919) is CORRECT?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It called for nationwide protest rallies and warned against minority violence.",
+        "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It called for nationwide protest rallies and warned against minority violence.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Amasya Circular (Jun 1919) is CORRECT?",
+      "options": [
+        "It declared the independence of the nation at risk and called the Sivas Congress.",
+        "It recognized the Treaty of Sèvres as binding on Anatolia.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It declared the independence of the nation at risk and called the Sivas Congress.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Erzurum Congress (Jul–Aug 1919) is CORRECT?",
+      "options": [
+        "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It declared borders indivisible, rejected mandates, and formed the Representative Committee."
+      ],
+      "answer": "It declared borders indivisible, rejected mandates, and formed the Representative Committee.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Sivas Congress (Sep 1919) is CORRECT?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+        "It transferred Western Anatolia to Italian administration."
+      ],
+      "answer": "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Amasya Protocol (Oct 1919) is CORRECT?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It compelled the Istanbul government to accept elections for a new parliament.",
+        "It dissolved the Representative Committee permanently.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It compelled the Istanbul government to accept elections for a new parliament.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Misak-ı Millî (Jan 1920) is CORRECT?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It defined indivisible national borders, economic independence, and minority rights.",
+        "It claimed full sovereignty over all former provinces in North Africa.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It defined indivisible national borders, economic independence, and minority rights.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Opening of TBMM (Apr 23, 1920) is CORRECT?",
+      "options": [
+        "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+        "It operated under the direct veto of the Allied High Commission.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Treaty of Sèvres (Aug 1920) is CORRECT?",
+      "options": [
+        "It was ratified by the TBMM and implemented across all provinces.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM."
+      ],
+      "answer": "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Eastern Front & Gümrü (1920) is CORRECT?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+        "It was fought primarily against British naval forces in the Aegean."
+      ],
+      "answer": "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Southern Front & Ankara (1921) is CORRECT?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa.",
+        "It ceded Hatay and Alexandretta permanently to Italy.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding First Battle of İnönü (Jan 1921) is CORRECT?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+        "It ended the War of Independence with the Lausanne Treaty.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Second Battle of İnönü (Mar–Apr 1921) is CORRECT?",
+      "options": [
+        "It halted Greek advances toward Eskişehir and Afyon.",
+        "It resulted in the capture of Ankara by Greek forces.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It halted Greek advances toward Eskişehir and Afyon.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Tekâlif-i Millîye (Aug 1921) is CORRECT?",
+      "options": [
+        "It was issued by the Ottoman Sultan in Istanbul.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It mobilized supplies and transport before the Battle of Sakarya."
+      ],
+      "answer": "It mobilized supplies and transport before the Battle of Sakarya.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Battle of Sakarya (Aug–Sep 1921) is CORRECT?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+        "It was fought on the Caucasian front against Tsarist Russia."
+      ],
+      "answer": "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Great Offensive & Dumlupınar (Aug 1922) is CORRECT?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It broke Greek lines and culminated in the liberation of İzmir.",
+        "It was an armistice signed without military engagement.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It broke Greek lines and culminated in the liberation of İzmir.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Armistice of Mudanya (Oct 1922) is CORRECT?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+        "It established the Mosul border in favor of TBMM.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Abolition of the Sultanate (Nov 1, 1922) is CORRECT?",
+      "options": [
+        "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+        "It simultaneously abolished the Republic of Turkey.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Treaty of Lausanne (Jul 1923) is CORRECT?",
+      "options": [
+        "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It secured international recognition, abolished capitulations, and left Mosul for later talks."
+      ],
+      "answer": "It secured international recognition, abolished capitulations, and left Mosul for later talks.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Tevhid-i Tedrisat (Mar 3, 1924) is CORRECT?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It unified all schools under the Ministry of National Education.",
+        "It placed all universities under foreign mandate supervision."
+      ],
+      "answer": "It unified all schools under the Ministry of National Education.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Abolition of the Caliphate (Mar 3, 1924) is CORRECT?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It reinforced secular republican sovereignty (Laiklik).",
+        "It transferred caliphal authority to the League of Nations.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It reinforced secular republican sovereignty (Laiklik).",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Turkish Civil Code (1926) is CORRECT?",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It adapted secular family, marriage, and inheritance law modeled on Switzerland.",
+        "It restored Sharia courts as the sole appellate authority.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It adapted secular family, marriage, and inheritance law modeled on Switzerland.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Kabotaj Law (1926) is CORRECT?",
+      "options": [
+        "It reserved coastal shipping and port operations in Turkish waters for Turks.",
+        "It granted foreign navies permanent cabotage rights in the Black Sea.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It reserved coastal shipping and port operations in Turkish waters for Turks.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Alphabet & Language Reform (1928) is CORRECT?",
+      "options": [
+        "It mandated Ottoman Persian script for all state decrees.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It adopted the phonetic Turkish Latin alphabet to raise literacy."
+      ],
+      "answer": "It adopted the phonetic Turkish Latin alphabet to raise literacy.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Montreux Convention (1936) is CORRECT?",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It restored full Turkish sovereignty and fortification rights over the Straits.",
+        "It retained the international Straits Commission permanently."
+      ],
+      "answer": "It restored full Turkish sovereignty and fortification rights over the Straits.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Altı Ok (1937) is CORRECT?",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism.",
+        "It included Monarchism and Colonialism as constitutional pillars.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Armistice of Mudros (Oct 30, 1918)? [Variant 4]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+        "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Havza Circular (May 1919)? [Variant 4]",
+      "options": [
+        "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+        "It called for nationwide protest rallies and warned against minority violence.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Amasya Circular (Jun 1919)? [Variant 4]",
+      "options": [
+        "It declared the independence of the nation at risk and called the Sivas Congress.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It recognized the Treaty of Sèvres as binding on Anatolia."
+      ],
+      "answer": "It recognized the Treaty of Sèvres as binding on Anatolia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Erzurum Congress (Jul–Aug 1919)? [Variant 4]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+        "It declared borders indivisible, rejected mandates, and formed the Representative Committee."
+      ],
+      "answer": "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Sivas Congress (Sep 1919)? [Variant 4]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred Western Anatolia to Italian administration.",
+        "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It transferred Western Anatolia to Italian administration.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Amasya Protocol (Oct 1919)? [Variant 4]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It dissolved the Representative Committee permanently.",
+        "It compelled the Istanbul government to accept elections for a new parliament.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It dissolved the Representative Committee permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Misak-ı Millî (Jan 1920)? [Variant 4]",
+      "options": [
+        "It claimed full sovereignty over all former provinces in North Africa.",
+        "It defined indivisible national borders, economic independence, and minority rights.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It claimed full sovereignty over all former provinces in North Africa.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Opening of TBMM (Apr 23, 1920)? [Variant 4]",
+      "options": [
+        "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It operated under the direct veto of the Allied High Commission."
+      ],
+      "answer": "It operated under the direct veto of the Allied High Commission.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Treaty of Sèvres (Aug 1920)? [Variant 4]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was ratified by the TBMM and implemented across all provinces.",
+        "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM."
+      ],
+      "answer": "It was ratified by the TBMM and implemented across all provinces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Eastern Front & Gümrü (1920)? [Variant 4]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought primarily against British naval forces in the Aegean.",
+        "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It was fought primarily against British naval forces in the Aegean.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Southern Front & Ankara (1921)? [Variant 4]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ceded Hatay and Alexandretta permanently to Italy.",
+        "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It ceded Hatay and Alexandretta permanently to Italy.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about First Battle of İnönü (Jan 1921)? [Variant 4]",
+      "options": [
+        "It ended the War of Independence with the Lausanne Treaty.",
+        "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It ended the War of Independence with the Lausanne Treaty.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Second Battle of İnönü (Mar–Apr 1921)? [Variant 4]",
+      "options": [
+        "It halted Greek advances toward Eskişehir and Afyon.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It resulted in the capture of Ankara by Greek forces."
+      ],
+      "answer": "It resulted in the capture of Ankara by Greek forces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Tekâlif-i Millîye (Aug 1921)? [Variant 4]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was issued by the Ottoman Sultan in Istanbul.",
+        "It mobilized supplies and transport before the Battle of Sakarya."
+      ],
+      "answer": "It was issued by the Ottoman Sultan in Istanbul.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Battle of Sakarya (Aug–Sep 1921)? [Variant 4]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought on the Caucasian front against Tsarist Russia.",
+        "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It was fought on the Caucasian front against Tsarist Russia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Great Offensive & Dumlupınar (Aug 1922)? [Variant 4]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was an armistice signed without military engagement.",
+        "It broke Greek lines and culminated in the liberation of İzmir.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It was an armistice signed without military engagement.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Armistice of Mudanya (Oct 1922)? [Variant 4]",
+      "options": [
+        "It established the Mosul border in favor of TBMM.",
+        "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It established the Mosul border in favor of TBMM.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Abolition of the Sultanate (Nov 1, 1922)? [Variant 4]",
+      "options": [
+        "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It simultaneously abolished the Republic of Turkey."
+      ],
+      "answer": "It simultaneously abolished the Republic of Turkey.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Treaty of Lausanne (Jul 1923)? [Variant 4]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+        "It secured international recognition, abolished capitulations, and left Mosul for later talks."
+      ],
+      "answer": "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Tevhid-i Tedrisat (Mar 3, 1924)? [Variant 4]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It placed all universities under foreign mandate supervision.",
+        "It unified all schools under the Ministry of National Education.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It placed all universities under foreign mandate supervision.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Abolition of the Caliphate (Mar 3, 1924)? [Variant 4]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred caliphal authority to the League of Nations.",
+        "It reinforced secular republican sovereignty (Laiklik).",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It transferred caliphal authority to the League of Nations.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Turkish Civil Code (1926)? [Variant 4]",
+      "options": [
+        "It restored Sharia courts as the sole appellate authority.",
+        "It adapted secular family, marriage, and inheritance law modeled on Switzerland.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It restored Sharia courts as the sole appellate authority.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Kabotaj Law (1926)? [Variant 4]",
+      "options": [
+        "It reserved coastal shipping and port operations in Turkish waters for Turks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It granted foreign navies permanent cabotage rights in the Black Sea."
+      ],
+      "answer": "It granted foreign navies permanent cabotage rights in the Black Sea.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Alphabet & Language Reform (1928)? [Variant 4]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It mandated Ottoman Persian script for all state decrees.",
+        "It adopted the phonetic Turkish Latin alphabet to raise literacy."
+      ],
+      "answer": "It mandated Ottoman Persian script for all state decrees.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Montreux Convention (1936)? [Variant 4]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It retained the international Straits Commission permanently.",
+        "It restored full Turkish sovereignty and fortification rights over the Straits.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It retained the international Straits Commission permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Altı Ok (1937)? [Variant 4]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It included Monarchism and Colonialism as constitutional pillars.",
+        "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It included Monarchism and Colonialism as constitutional pillars.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Armistice of Mudros (Oct 30, 1918) is NOT correct? [Variant 5]",
+      "options": [
+        "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+        "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Havza Circular (May 1919) is NOT correct? [Variant 5]",
+      "options": [
+        "It called for nationwide protest rallies and warned against minority violence.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ordered the disbandment of all Müdafaa-i Hukuk societies."
+      ],
+      "answer": "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Amasya Circular (Jun 1919) is NOT correct? [Variant 5]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It recognized the Treaty of Sèvres as binding on Anatolia.",
+        "It declared the independence of the nation at risk and called the Sivas Congress."
+      ],
+      "answer": "It recognized the Treaty of Sèvres as binding on Anatolia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Erzurum Congress (Jul–Aug 1919) is NOT correct? [Variant 5]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+        "It declared borders indivisible, rejected mandates, and formed the Representative Committee.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Sivas Congress (Sep 1919) is NOT correct? [Variant 5]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred Western Anatolia to Italian administration.",
+        "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It transferred Western Anatolia to Italian administration.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Amasya Protocol (Oct 1919) is NOT correct? [Variant 5]",
+      "options": [
+        "It dissolved the Representative Committee permanently.",
+        "It compelled the Istanbul government to accept elections for a new parliament.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It dissolved the Representative Committee permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Misak-ı Millî (Jan 1920) is NOT correct? [Variant 5]",
+      "options": [
+        "It defined indivisible national borders, economic independence, and minority rights.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It claimed full sovereignty over all former provinces in North Africa."
+      ],
+      "answer": "It claimed full sovereignty over all former provinces in North Africa.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Opening of TBMM (Apr 23, 1920) is NOT correct? [Variant 5]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It operated under the direct veto of the Allied High Commission.",
+        "It established superior assembly authority (Meclis Hükümeti) in Ankara."
+      ],
+      "answer": "It operated under the direct veto of the Allied High Commission.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Treaty of Sèvres (Aug 1920) is NOT correct? [Variant 5]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was ratified by the TBMM and implemented across all provinces.",
+        "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It was ratified by the TBMM and implemented across all provinces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Eastern Front & Gümrü (1920) is NOT correct? [Variant 5]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought primarily against British naval forces in the Aegean.",
+        "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It was fought primarily against British naval forces in the Aegean.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Southern Front & Ankara (1921) is NOT correct? [Variant 5]",
+      "options": [
+        "It ceded Hatay and Alexandretta permanently to Italy.",
+        "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It ceded Hatay and Alexandretta permanently to Italy.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about First Battle of İnönü (Jan 1921) is NOT correct? [Variant 5]",
+      "options": [
+        "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ended the War of Independence with the Lausanne Treaty."
+      ],
+      "answer": "It ended the War of Independence with the Lausanne Treaty.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Second Battle of İnönü (Mar–Apr 1921) is NOT correct? [Variant 5]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It resulted in the capture of Ankara by Greek forces.",
+        "It halted Greek advances toward Eskişehir and Afyon."
+      ],
+      "answer": "It resulted in the capture of Ankara by Greek forces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Tekâlif-i Millîye (Aug 1921) is NOT correct? [Variant 5]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was issued by the Ottoman Sultan in Istanbul.",
+        "It mobilized supplies and transport before the Battle of Sakarya.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It was issued by the Ottoman Sultan in Istanbul.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Battle of Sakarya (Aug–Sep 1921) is NOT correct? [Variant 5]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought on the Caucasian front against Tsarist Russia.",
+        "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It was fought on the Caucasian front against Tsarist Russia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Great Offensive & Dumlupınar (Aug 1922) is NOT correct? [Variant 5]",
+      "options": [
+        "It was an armistice signed without military engagement.",
+        "It broke Greek lines and culminated in the liberation of İzmir.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It was an armistice signed without military engagement.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Armistice of Mudanya (Oct 1922) is NOT correct? [Variant 5]",
+      "options": [
+        "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It established the Mosul border in favor of TBMM."
+      ],
+      "answer": "It established the Mosul border in favor of TBMM.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Abolition of the Sultanate (Nov 1, 1922) is NOT correct? [Variant 5]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It simultaneously abolished the Republic of Turkey.",
+        "It separated the Sultanate from the Caliphate and ended Ottoman political rule."
+      ],
+      "answer": "It simultaneously abolished the Republic of Turkey.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Treaty of Lausanne (Jul 1923) is NOT correct? [Variant 5]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+        "It secured international recognition, abolished capitulations, and left Mosul for later talks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Tevhid-i Tedrisat (Mar 3, 1924) is NOT correct? [Variant 5]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It placed all universities under foreign mandate supervision.",
+        "It unified all schools under the Ministry of National Education.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It placed all universities under foreign mandate supervision.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Abolition of the Caliphate (Mar 3, 1924) is NOT correct? [Variant 5]",
+      "options": [
+        "It transferred caliphal authority to the League of Nations.",
+        "It reinforced secular republican sovereignty (Laiklik).",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It transferred caliphal authority to the League of Nations.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Turkish Civil Code (1926) is NOT correct? [Variant 5]",
+      "options": [
+        "It adapted secular family, marriage, and inheritance law modeled on Switzerland.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It restored Sharia courts as the sole appellate authority."
+      ],
+      "answer": "It restored Sharia courts as the sole appellate authority.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Kabotaj Law (1926) is NOT correct? [Variant 5]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It granted foreign navies permanent cabotage rights in the Black Sea.",
+        "It reserved coastal shipping and port operations in Turkish waters for Turks."
+      ],
+      "answer": "It granted foreign navies permanent cabotage rights in the Black Sea.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Alphabet & Language Reform (1928) is NOT correct? [Variant 5]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It mandated Ottoman Persian script for all state decrees.",
+        "It adopted the phonetic Turkish Latin alphabet to raise literacy.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It mandated Ottoman Persian script for all state decrees.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Montreux Convention (1936) is NOT correct? [Variant 5]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It retained the international Straits Commission permanently.",
+        "It restored full Turkish sovereignty and fortification rights over the Straits.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It retained the international Straits Commission permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Altı Ok (1937) is NOT correct? [Variant 5]",
+      "options": [
+        "It included Monarchism and Colonialism as constitutional pillars.",
+        "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It included Monarchism and Colonialism as constitutional pillars.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Armistice of Mudros (Oct 30, 1918) is CORRECT? [Variant 6]",
+      "options": [
+        "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces."
+      ],
+      "answer": "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Havza Circular (May 1919) is CORRECT? [Variant 6]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It called for nationwide protest rallies and warned against minority violence.",
+        "It ordered the disbandment of all Müdafaa-i Hukuk societies."
+      ],
+      "answer": "It called for nationwide protest rallies and warned against minority violence.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Amasya Circular (Jun 1919) is CORRECT? [Variant 6]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It declared the independence of the nation at risk and called the Sivas Congress.",
+        "It recognized the Treaty of Sèvres as binding on Anatolia.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It declared the independence of the nation at risk and called the Sivas Congress.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Erzurum Congress (Jul–Aug 1919) is CORRECT? [Variant 6]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It declared borders indivisible, rejected mandates, and formed the Representative Committee.",
+        "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It declared borders indivisible, rejected mandates, and formed the Representative Committee.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Sivas Congress (Sep 1919) is CORRECT? [Variant 6]",
+      "options": [
+        "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+        "It transferred Western Anatolia to Italian administration.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Amasya Protocol (Oct 1919) is CORRECT? [Variant 6]",
+      "options": [
+        "It dissolved the Representative Committee permanently.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It compelled the Istanbul government to accept elections for a new parliament."
+      ],
+      "answer": "It compelled the Istanbul government to accept elections for a new parliament.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Misak-ı Millî (Jan 1920) is CORRECT? [Variant 6]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It defined indivisible national borders, economic independence, and minority rights.",
+        "It claimed full sovereignty over all former provinces in North Africa."
+      ],
+      "answer": "It defined indivisible national borders, economic independence, and minority rights.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Opening of TBMM (Apr 23, 1920) is CORRECT? [Variant 6]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+        "It operated under the direct veto of the Allied High Commission.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Treaty of Sèvres (Aug 1920) is CORRECT? [Variant 6]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM.",
+        "It was ratified by the TBMM and implemented across all provinces.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Eastern Front & Gümrü (1920) is CORRECT? [Variant 6]",
+      "options": [
+        "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+        "It was fought primarily against British naval forces in the Aegean.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Southern Front & Ankara (1921) is CORRECT? [Variant 6]",
+      "options": [
+        "It ceded Hatay and Alexandretta permanently to Italy.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa."
+      ],
+      "answer": "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding First Battle of İnönü (Jan 1921) is CORRECT? [Variant 6]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+        "It ended the War of Independence with the Lausanne Treaty."
+      ],
+      "answer": "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Second Battle of İnönü (Mar–Apr 1921) is CORRECT? [Variant 6]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It halted Greek advances toward Eskişehir and Afyon.",
+        "It resulted in the capture of Ankara by Greek forces.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It halted Greek advances toward Eskişehir and Afyon.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Tekâlif-i Millîye (Aug 1921) is CORRECT? [Variant 6]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It mobilized supplies and transport before the Battle of Sakarya.",
+        "It was issued by the Ottoman Sultan in Istanbul.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It mobilized supplies and transport before the Battle of Sakarya.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Battle of Sakarya (Aug–Sep 1921) is CORRECT? [Variant 6]",
+      "options": [
+        "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+        "It was fought on the Caucasian front against Tsarist Russia.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Great Offensive & Dumlupınar (Aug 1922) is CORRECT? [Variant 6]",
+      "options": [
+        "It was an armistice signed without military engagement.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It broke Greek lines and culminated in the liberation of İzmir."
+      ],
+      "answer": "It broke Greek lines and culminated in the liberation of İzmir.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Armistice of Mudanya (Oct 1922) is CORRECT? [Variant 6]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+        "It established the Mosul border in favor of TBMM."
+      ],
+      "answer": "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Abolition of the Sultanate (Nov 1, 1922) is CORRECT? [Variant 6]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+        "It simultaneously abolished the Republic of Turkey.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Treaty of Lausanne (Jul 1923) is CORRECT? [Variant 6]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It secured international recognition, abolished capitulations, and left Mosul for later talks.",
+        "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It secured international recognition, abolished capitulations, and left Mosul for later talks.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Tevhid-i Tedrisat (Mar 3, 1924) is CORRECT? [Variant 6]",
+      "options": [
+        "It unified all schools under the Ministry of National Education.",
+        "It placed all universities under foreign mandate supervision.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It unified all schools under the Ministry of National Education.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Abolition of the Caliphate (Mar 3, 1924) is CORRECT? [Variant 6]",
+      "options": [
+        "It transferred caliphal authority to the League of Nations.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It reinforced secular republican sovereignty (Laiklik)."
+      ],
+      "answer": "It reinforced secular republican sovereignty (Laiklik).",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Turkish Civil Code (1926) is CORRECT? [Variant 6]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It adapted secular family, marriage, and inheritance law modeled on Switzerland.",
+        "It restored Sharia courts as the sole appellate authority."
+      ],
+      "answer": "It adapted secular family, marriage, and inheritance law modeled on Switzerland.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Kabotaj Law (1926) is CORRECT? [Variant 6]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It reserved coastal shipping and port operations in Turkish waters for Turks.",
+        "It granted foreign navies permanent cabotage rights in the Black Sea.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It reserved coastal shipping and port operations in Turkish waters for Turks.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Alphabet & Language Reform (1928) is CORRECT? [Variant 6]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It adopted the phonetic Turkish Latin alphabet to raise literacy.",
+        "It mandated Ottoman Persian script for all state decrees.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It adopted the phonetic Turkish Latin alphabet to raise literacy.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Montreux Convention (1936) is CORRECT? [Variant 6]",
+      "options": [
+        "It restored full Turkish sovereignty and fortification rights over the Straits.",
+        "It retained the international Straits Commission permanently.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It restored full Turkish sovereignty and fortification rights over the Straits.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements regarding Altı Ok (1937) is CORRECT? [Variant 6]",
+      "options": [
+        "It included Monarchism and Colonialism as constitutional pillars.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism."
+      ],
+      "answer": "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Armistice of Mudros (Oct 30, 1918)? [Variant 7]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+        "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces."
+      ],
+      "answer": "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Havza Circular (May 1919)? [Variant 7]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+        "It called for nationwide protest rallies and warned against minority violence.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Amasya Circular (Jun 1919)? [Variant 7]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It recognized the Treaty of Sèvres as binding on Anatolia.",
+        "It declared the independence of the nation at risk and called the Sivas Congress.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It recognized the Treaty of Sèvres as binding on Anatolia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Erzurum Congress (Jul–Aug 1919)? [Variant 7]",
+      "options": [
+        "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+        "It declared borders indivisible, rejected mandates, and formed the Representative Committee.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Sivas Congress (Sep 1919)? [Variant 7]",
+      "options": [
+        "It unified all regional defense societies under the Anatolia and Rumelia Association.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred Western Anatolia to Italian administration."
+      ],
+      "answer": "It transferred Western Anatolia to Italian administration.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Amasya Protocol (Oct 1919)? [Variant 7]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It dissolved the Representative Committee permanently.",
+        "It compelled the Istanbul government to accept elections for a new parliament."
+      ],
+      "answer": "It dissolved the Representative Committee permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Misak-ı Millî (Jan 1920)? [Variant 7]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It claimed full sovereignty over all former provinces in North Africa.",
+        "It defined indivisible national borders, economic independence, and minority rights.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It claimed full sovereignty over all former provinces in North Africa.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Opening of TBMM (Apr 23, 1920)? [Variant 7]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It operated under the direct veto of the Allied High Commission.",
+        "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It operated under the direct veto of the Allied High Commission.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Treaty of Sèvres (Aug 1920)? [Variant 7]",
+      "options": [
+        "It was ratified by the TBMM and implemented across all provinces.",
+        "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It was ratified by the TBMM and implemented across all provinces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Eastern Front & Gümrü (1920)? [Variant 7]",
+      "options": [
+        "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought primarily against British naval forces in the Aegean."
+      ],
+      "answer": "It was fought primarily against British naval forces in the Aegean.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Southern Front & Ankara (1921)? [Variant 7]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ceded Hatay and Alexandretta permanently to Italy.",
+        "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa."
+      ],
+      "answer": "It ceded Hatay and Alexandretta permanently to Italy.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about First Battle of İnönü (Jan 1921)? [Variant 7]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ended the War of Independence with the Lausanne Treaty.",
+        "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It ended the War of Independence with the Lausanne Treaty.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Second Battle of İnönü (Mar–Apr 1921)? [Variant 7]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It resulted in the capture of Ankara by Greek forces.",
+        "It halted Greek advances toward Eskişehir and Afyon.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It resulted in the capture of Ankara by Greek forces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Tekâlif-i Millîye (Aug 1921)? [Variant 7]",
+      "options": [
+        "It was issued by the Ottoman Sultan in Istanbul.",
+        "It mobilized supplies and transport before the Battle of Sakarya.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It was issued by the Ottoman Sultan in Istanbul.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Battle of Sakarya (Aug–Sep 1921)? [Variant 7]",
+      "options": [
+        "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought on the Caucasian front against Tsarist Russia."
+      ],
+      "answer": "It was fought on the Caucasian front against Tsarist Russia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Great Offensive & Dumlupınar (Aug 1922)? [Variant 7]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was an armistice signed without military engagement.",
+        "It broke Greek lines and culminated in the liberation of İzmir."
+      ],
+      "answer": "It was an armistice signed without military engagement.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Armistice of Mudanya (Oct 1922)? [Variant 7]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It established the Mosul border in favor of TBMM.",
+        "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It established the Mosul border in favor of TBMM.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Abolition of the Sultanate (Nov 1, 1922)? [Variant 7]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It simultaneously abolished the Republic of Turkey.",
+        "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It simultaneously abolished the Republic of Turkey.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Treaty of Lausanne (Jul 1923)? [Variant 7]",
+      "options": [
+        "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+        "It secured international recognition, abolished capitulations, and left Mosul for later talks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Tevhid-i Tedrisat (Mar 3, 1924)? [Variant 7]",
+      "options": [
+        "It unified all schools under the Ministry of National Education.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It placed all universities under foreign mandate supervision."
+      ],
+      "answer": "It placed all universities under foreign mandate supervision.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Abolition of the Caliphate (Mar 3, 1924)? [Variant 7]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred caliphal authority to the League of Nations.",
+        "It reinforced secular republican sovereignty (Laiklik)."
+      ],
+      "answer": "It transferred caliphal authority to the League of Nations.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Turkish Civil Code (1926)? [Variant 7]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It restored Sharia courts as the sole appellate authority.",
+        "It adapted secular family, marriage, and inheritance law modeled on Switzerland.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It restored Sharia courts as the sole appellate authority.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Kabotaj Law (1926)? [Variant 7]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It granted foreign navies permanent cabotage rights in the Black Sea.",
+        "It reserved coastal shipping and port operations in Turkish waters for Turks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It granted foreign navies permanent cabotage rights in the Black Sea.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Alphabet & Language Reform (1928)? [Variant 7]",
+      "options": [
+        "It mandated Ottoman Persian script for all state decrees.",
+        "It adopted the phonetic Turkish Latin alphabet to raise literacy.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It mandated Ottoman Persian script for all state decrees.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Montreux Convention (1936)? [Variant 7]",
+      "options": [
+        "It restored full Turkish sovereignty and fortification rights over the Straits.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It retained the international Straits Commission permanently."
+      ],
+      "answer": "It retained the international Straits Commission permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following CANNOT be said about Altı Ok (1937)? [Variant 7]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It included Monarchism and Colonialism as constitutional pillars.",
+        "It codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism."
+      ],
+      "answer": "It included Monarchism and Colonialism as constitutional pillars.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Armistice of Mudros (Oct 30, 1918) is NOT correct? [Variant 8]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+        "It Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It It permanently guaranteed Ottoman sovereignty over Eastern Thrace and Mosul without occupation.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Havza Circular (May 1919) is NOT correct? [Variant 8]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+        "It called for nationwide protest rallies and warned against minority violence.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It ordered the disbandment of all Müdafaa-i Hukuk societies.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Amasya Circular (Jun 1919) is NOT correct? [Variant 8]",
+      "options": [
+        "It recognized the Treaty of Sèvres as binding on Anatolia.",
+        "It declared the independence of the nation at risk and called the Sivas Congress.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It recognized the Treaty of Sèvres as binding on Anatolia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Erzurum Congress (Jul–Aug 1919) is NOT correct? [Variant 8]",
+      "options": [
+        "It declared borders indivisible, rejected mandates, and formed the Representative Committee.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It abolished the Ottoman Caliphate and proclaimed the Republic."
+      ],
+      "answer": "It abolished the Ottoman Caliphate and proclaimed the Republic.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Sivas Congress (Sep 1919) is NOT correct? [Variant 8]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It transferred Western Anatolia to Italian administration.",
+        "It unified all regional defense societies under the Anatolia and Rumelia Association."
+      ],
+      "answer": "It transferred Western Anatolia to Italian administration.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Amasya Protocol (Oct 1919) is NOT correct? [Variant 8]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It dissolved the Representative Committee permanently.",
+        "It compelled the Istanbul government to accept elections for a new parliament.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It dissolved the Representative Committee permanently.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Misak-ı Millî (Jan 1920) is NOT correct? [Variant 8]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It claimed full sovereignty over all former provinces in North Africa.",
+        "It defined indivisible national borders, economic independence, and minority rights.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It claimed full sovereignty over all former provinces in North Africa.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Opening of TBMM (Apr 23, 1920) is NOT correct? [Variant 8]",
+      "options": [
+        "It operated under the direct veto of the Allied High Commission.",
+        "It established superior assembly authority (Meclis Hükümeti) in Ankara.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It operated under the direct veto of the Allied High Commission.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Treaty of Sèvres (Aug 1920) is NOT correct? [Variant 8]",
+      "options": [
+        "It partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was ratified by the TBMM and implemented across all provinces."
+      ],
+      "answer": "It was ratified by the TBMM and implemented across all provinces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Eastern Front & Gümrü (1920) is NOT correct? [Variant 8]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought primarily against British naval forces in the Aegean.",
+        "It ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty."
+      ],
+      "answer": "It was fought primarily against British naval forces in the Aegean.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Southern Front & Ankara (1921) is NOT correct? [Variant 8]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ceded Hatay and Alexandretta permanently to Italy.",
+        "It ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It ceded Hatay and Alexandretta permanently to Italy.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about First Battle of İnönü (Jan 1921) is NOT correct? [Variant 8]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It ended the War of Independence with the Lausanne Treaty.",
+        "It boosted morale, led to the London Conference, and preceded Soviet ties.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It ended the War of Independence with the Lausanne Treaty.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Second Battle of İnönü (Mar–Apr 1921) is NOT correct? [Variant 8]",
+      "options": [
+        "It resulted in the capture of Ankara by Greek forces.",
+        "It halted Greek advances toward Eskişehir and Afyon.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It resulted in the capture of Ankara by Greek forces.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Tekâlif-i Millîye (Aug 1921) is NOT correct? [Variant 8]",
+      "options": [
+        "It mobilized supplies and transport before the Battle of Sakarya.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was issued by the Ottoman Sultan in Istanbul."
+      ],
+      "answer": "It was issued by the Ottoman Sultan in Istanbul.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Battle of Sakarya (Aug–Sep 1921) is NOT correct? [Variant 8]",
+      "options": [
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was fought on the Caucasian front against Tsarist Russia.",
+        "It stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles."
+      ],
+      "answer": "It was fought on the Caucasian front against Tsarist Russia.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Great Offensive & Dumlupınar (Aug 1922) is NOT correct? [Variant 8]",
+      "options": [
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It was an armistice signed without military engagement.",
+        "It broke Greek lines and culminated in the liberation of İzmir.",
+        "It was enacted exclusively by the Austro-Hungarian Empire."
+      ],
+      "answer": "It was an armistice signed without military engagement.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Armistice of Mudanya (Oct 1922) is NOT correct? [Variant 8]",
+      "options": [
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It established the Mosul border in favor of TBMM.",
+        "It secured a ceasefire and returned Eastern Thrace and Edirne without fighting.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935."
+      ],
+      "answer": "It established the Mosul border in favor of TBMM.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Abolition of the Sultanate (Nov 1, 1922) is NOT correct? [Variant 8]",
+      "options": [
+        "It simultaneously abolished the Republic of Turkey.",
+        "It separated the Sultanate from the Caliphate and ended Ottoman political rule.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule."
+      ],
+      "answer": "It simultaneously abolished the Republic of Turkey.",
+      "points": 100
+    },
+    {
+      "q": "Which of the following statements about Treaty of Lausanne (Jul 1923) is NOT correct? [Variant 8]",
+      "options": [
+        "It secured international recognition, abolished capitulations, and left Mosul for later talks.",
+        "It was enacted exclusively by the Austro-Hungarian Empire.",
+        "It required the immediate restoration of the Capitulations in 1935.",
+        "It annulled the 1924 Constitution in favor of hereditary rule.",
+        "It fully resolved the Mosul sovereignty dispute in Turkey's favor."
+      ],
+      "answer": "It fully resolved the Mosul sovereignty dispute in Turkey's favor.",
+      "points": 100
+    }
   ],
-
-  typeIn: [
-    { q: "Date the Armistice of Mudros was signed (e.g., 30 October 1918):", accept: ["30 october 1918", "october 30 1918", "oct 30 1918"], display: "30 October 1918", points: 150 },
-    { q: "Ottoman Minister of Naval Affairs who signed the Armistice of Mudros:", accept: ["rauf orbay", "rauf bey", "orbay"], display: "Rauf Orbay", points: 150 },
-    { q: "Number of articles in U.S. President Woodrow Wilson's peace principles:", accept: ["14", "fourteen"], display: "14 (Fourteen Points)", points: 150 },
-    { q: "Date Greek forces landed in İzmir (day month year):", accept: ["15 may 1919", "may 15 1919"], display: "15 May 1919", points: 150 },
-    { q: "Date Mustafa Kemal Pasha landed in Samsun (day month year):", accept: ["19 may 1919", "may 19 1919"], display: "19 May 1919", points: 150 },
-    { q: "Date of the Havza Circular (day month year):", accept: ["28 may 1919", "may 28 1919"], display: "28 May 1919", points: 150 },
-    { q: "Date Mustafa Kemal resigned from his military career and official position:", accept: ["8 july 1919", "july 8 1919"], display: "8 July 1919", points: 150 },
-    { q: "Turkish name for the National Pact adopted by the last Ottoman Chamber of Deputies:", accept: ["misak-i milli", "misak i milli", "misak-ı millî", "national pact"], display: "Misak-ı Millî (National Pact)", points: 150 },
-    { q: "Date the Grand National Assembly (TBMM) opened in Ankara:", accept: ["23 april 1920", "april 23 1920"], display: "23 April 1920", points: 150 },
-    { q: "Commander of the Eastern Front who led the campaign against Armenia and signed Gümrü:", accept: ["kazim karabekir", "karabekir", "kâzım karabekir"], display: "Kâzım Karabekir Pasha", points: 150 },
-    { q: "Hero who ignited the struggle against the French in Maraş:", accept: ["sutcu imam", "sütçü imam"], display: "Sütçü İmam", points: 150 },
-    { q: "Honorary title awarded to Antep for its heroism on the Southern Front:", accept: ["gazi", "gazi antep"], display: "Gazi (Gaziantep)", points: 150 },
-    { q: "Honorary title awarded to Urfa for its heroism on the Southern Front:", accept: ["sanli", "şanlı", "sanli urfa"], display: "Şanlı (Şanlıurfa)", points: 150 },
-    { q: "Honorary title awarded to Maraş for its heroism on the Southern Front:", accept: ["kahraman", "kahramanmaras", "kahraman maras"], display: "Kahraman (Kahramanmaraş)", points: 150 },
-    { q: "Date of the Treaty of Moscow (Turkish-Soviet Treaty of Friendship and Brotherhood):", accept: ["16 march 1921", "march 16 1921"], display: "16 March 1921", points: 150 },
-    { q: "Date the Turkish National Anthem was adopted by the TBMM:", accept: ["12 march 1921", "march 12 1921"], display: "12 March 1921", points: 150 },
-    { q: "Name of the 7–8 August 1921 orders issued by Mustafa Kemal to supply the army:", accept: ["tekalif-i milliye", "tekalifi milliye", "national obligations orders"], display: "Tekâlif-i Milliye (National Obligations Orders)", points: 150 },
-    { q: "Date the Turkish army entered İzmir during the final phase of the Great Offensive:", accept: ["9 september 1922", "september 9 1922"], display: "9 September 1922", points: 150 },
-    { q: "Armistice signed on 11 October 1922 that ended the Greco-Turkish War and paved way for Lausanne:", accept: ["mudanya", "armistice of mudanya"], display: "Armistice of Mudanya", points: 150 },
-    { q: "Date the Treaty of Lausanne was signed:", accept: ["24 july 1923", "july 24 1923"], display: "24 July 1923", points: 150 },
-    { q: "Date Allied forces completed the evacuation of Istanbul under Lausanne:", accept: ["6 october 1923", "october 6 1923", "oct 6 1923"], display: "6 October 1923", points: 150 },
-    { q: "Year of the Montreux Convention that resolved the Turkish Straits question:", accept: ["1936"], display: "1936", points: 150 }
+  "typeIn": [],
+  "bluff": [
+    {
+      "prompt": "Which committee formed at Erzurum and expanded at Sivas acted as the executive body before the TBMM opened?",
+      "realAnswer": "Representative Committee (Heyet-i Temsiliye)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "Which 1921 treaty between the TBMM and Soviet Russia secured northern-eastern diplomatic backing?",
+      "realAnswer": "Treaty of Moscow",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "Which 1936 convention restored full Turkish sovereignty over the Bosphorus and Dardanelles?",
+      "realAnswer": "Montreux Convention",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "Which city served as the headquarters of the Grand National Assembly (TBMM) from April 1920?",
+      "realAnswer": "Ankara",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "Which 1920 treaty was the first international treaty signed by the TBMM government?",
+      "realAnswer": "Treaty of Gümrü",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "Which wartime armistice on October 30, 1918 opened Anatolia to Allied occupation under Articles 7 and 24?",
+      "realAnswer": "Armistice of Mudros",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "Which circular (June 1919) first stated that the independence of the nation would be saved by the resolve and decision of the nation?",
+      "realAnswer": "Amasya Circular",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "Which law of March 3, 1924 unified all schools under the Ministry of National Education?",
+      "realAnswer": "Tevhid-i Tedrisat Law",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #9)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #10)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #11)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #12)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it halted Greek advances toward Eskişehir and Afyon (Item #13)?",
+      "realAnswer": "Second Battle of İnönü (Mar–Apr 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it mobilized supplies and transport before the Battle of Sakarya (Item #14)?",
+      "realAnswer": "Tekâlif-i Millîye (Aug 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles (Item #15)?",
+      "realAnswer": "Battle of Sakarya (Aug–Sep 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it broke Greek lines and culminated in the liberation of İzmir (Item #16)?",
+      "realAnswer": "Great Offensive & Dumlupınar (Aug 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured a ceasefire and returned Eastern Thrace and Edirne without fighting (Item #17)?",
+      "realAnswer": "Armistice of Mudanya (Oct 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it separated the Sultanate from the Caliphate and ended Ottoman political rule (Item #18)?",
+      "realAnswer": "Abolition of the Sultanate (Nov 1, 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured international recognition, abolished capitulations, and left Mosul for later talks (Item #19)?",
+      "realAnswer": "Treaty of Lausanne (Jul 1923)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all schools under the Ministry of National Education (Item #20)?",
+      "realAnswer": "Tevhid-i Tedrisat (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reinforced secular republican sovereignty (Laiklik) (Item #21)?",
+      "realAnswer": "Abolition of the Caliphate (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adapted secular family, marriage, and inheritance law modeled on Switzerland (Item #22)?",
+      "realAnswer": "Turkish Civil Code (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reserved coastal shipping and port operations in Turkish waters for Turks (Item #23)?",
+      "realAnswer": "Kabotaj Law (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adopted the phonetic Turkish Latin alphabet to raise literacy (Item #24)?",
+      "realAnswer": "Alphabet & Language Reform (1928)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it restored full Turkish sovereignty and fortification rights over the Straits (Item #25)?",
+      "realAnswer": "Montreux Convention (1936)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism (Item #26)?",
+      "realAnswer": "Altı Ok (1937)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces (Item #27)?",
+      "realAnswer": "Armistice of Mudros (Oct 30, 1918)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it called for nationwide protest rallies and warned against minority violence (Item #28)?",
+      "realAnswer": "Havza Circular (May 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared the independence of the nation at risk and called the Sivas Congress (Item #29)?",
+      "realAnswer": "Amasya Circular (Jun 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared borders indivisible, rejected mandates, and formed the Representative Committee (Item #30)?",
+      "realAnswer": "Erzurum Congress (Jul–Aug 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all regional defense societies under the Anatolia and Rumelia Association (Item #31)?",
+      "realAnswer": "Sivas Congress (Sep 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it compelled the Istanbul government to accept elections for a new parliament (Item #32)?",
+      "realAnswer": "Amasya Protocol (Oct 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it defined indivisible national borders, economic independence, and minority rights (Item #33)?",
+      "realAnswer": "Misak-ı Millî (Jan 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it established superior assembly authority (Meclis Hükümeti) in Ankara (Item #34)?",
+      "realAnswer": "Opening of TBMM (Apr 23, 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #35)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #36)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #37)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #38)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it halted Greek advances toward Eskişehir and Afyon (Item #39)?",
+      "realAnswer": "Second Battle of İnönü (Mar–Apr 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it mobilized supplies and transport before the Battle of Sakarya (Item #40)?",
+      "realAnswer": "Tekâlif-i Millîye (Aug 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles (Item #41)?",
+      "realAnswer": "Battle of Sakarya (Aug–Sep 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it broke Greek lines and culminated in the liberation of İzmir (Item #42)?",
+      "realAnswer": "Great Offensive & Dumlupınar (Aug 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured a ceasefire and returned Eastern Thrace and Edirne without fighting (Item #43)?",
+      "realAnswer": "Armistice of Mudanya (Oct 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it separated the Sultanate from the Caliphate and ended Ottoman political rule (Item #44)?",
+      "realAnswer": "Abolition of the Sultanate (Nov 1, 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured international recognition, abolished capitulations, and left Mosul for later talks (Item #45)?",
+      "realAnswer": "Treaty of Lausanne (Jul 1923)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all schools under the Ministry of National Education (Item #46)?",
+      "realAnswer": "Tevhid-i Tedrisat (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reinforced secular republican sovereignty (Laiklik) (Item #47)?",
+      "realAnswer": "Abolition of the Caliphate (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adapted secular family, marriage, and inheritance law modeled on Switzerland (Item #48)?",
+      "realAnswer": "Turkish Civil Code (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reserved coastal shipping and port operations in Turkish waters for Turks (Item #49)?",
+      "realAnswer": "Kabotaj Law (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adopted the phonetic Turkish Latin alphabet to raise literacy (Item #50)?",
+      "realAnswer": "Alphabet & Language Reform (1928)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it restored full Turkish sovereignty and fortification rights over the Straits (Item #51)?",
+      "realAnswer": "Montreux Convention (1936)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism (Item #52)?",
+      "realAnswer": "Altı Ok (1937)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces (Item #53)?",
+      "realAnswer": "Armistice of Mudros (Oct 30, 1918)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it called for nationwide protest rallies and warned against minority violence (Item #54)?",
+      "realAnswer": "Havza Circular (May 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared the independence of the nation at risk and called the Sivas Congress (Item #55)?",
+      "realAnswer": "Amasya Circular (Jun 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared borders indivisible, rejected mandates, and formed the Representative Committee (Item #56)?",
+      "realAnswer": "Erzurum Congress (Jul–Aug 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all regional defense societies under the Anatolia and Rumelia Association (Item #57)?",
+      "realAnswer": "Sivas Congress (Sep 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it compelled the Istanbul government to accept elections for a new parliament (Item #58)?",
+      "realAnswer": "Amasya Protocol (Oct 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it defined indivisible national borders, economic independence, and minority rights (Item #59)?",
+      "realAnswer": "Misak-ı Millî (Jan 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it established superior assembly authority (Meclis Hükümeti) in Ankara (Item #60)?",
+      "realAnswer": "Opening of TBMM (Apr 23, 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #61)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #62)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #63)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #64)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it halted Greek advances toward Eskişehir and Afyon (Item #65)?",
+      "realAnswer": "Second Battle of İnönü (Mar–Apr 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it mobilized supplies and transport before the Battle of Sakarya (Item #66)?",
+      "realAnswer": "Tekâlif-i Millîye (Aug 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles (Item #67)?",
+      "realAnswer": "Battle of Sakarya (Aug–Sep 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it broke Greek lines and culminated in the liberation of İzmir (Item #68)?",
+      "realAnswer": "Great Offensive & Dumlupınar (Aug 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured a ceasefire and returned Eastern Thrace and Edirne without fighting (Item #69)?",
+      "realAnswer": "Armistice of Mudanya (Oct 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it separated the Sultanate from the Caliphate and ended Ottoman political rule (Item #70)?",
+      "realAnswer": "Abolition of the Sultanate (Nov 1, 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured international recognition, abolished capitulations, and left Mosul for later talks (Item #71)?",
+      "realAnswer": "Treaty of Lausanne (Jul 1923)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all schools under the Ministry of National Education (Item #72)?",
+      "realAnswer": "Tevhid-i Tedrisat (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reinforced secular republican sovereignty (Laiklik) (Item #73)?",
+      "realAnswer": "Abolition of the Caliphate (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adapted secular family, marriage, and inheritance law modeled on Switzerland (Item #74)?",
+      "realAnswer": "Turkish Civil Code (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reserved coastal shipping and port operations in Turkish waters for Turks (Item #75)?",
+      "realAnswer": "Kabotaj Law (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adopted the phonetic Turkish Latin alphabet to raise literacy (Item #76)?",
+      "realAnswer": "Alphabet & Language Reform (1928)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it restored full Turkish sovereignty and fortification rights over the Straits (Item #77)?",
+      "realAnswer": "Montreux Convention (1936)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism (Item #78)?",
+      "realAnswer": "Altı Ok (1937)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces (Item #79)?",
+      "realAnswer": "Armistice of Mudros (Oct 30, 1918)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it called for nationwide protest rallies and warned against minority violence (Item #80)?",
+      "realAnswer": "Havza Circular (May 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared the independence of the nation at risk and called the Sivas Congress (Item #81)?",
+      "realAnswer": "Amasya Circular (Jun 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared borders indivisible, rejected mandates, and formed the Representative Committee (Item #82)?",
+      "realAnswer": "Erzurum Congress (Jul–Aug 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all regional defense societies under the Anatolia and Rumelia Association (Item #83)?",
+      "realAnswer": "Sivas Congress (Sep 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it compelled the Istanbul government to accept elections for a new parliament (Item #84)?",
+      "realAnswer": "Amasya Protocol (Oct 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it defined indivisible national borders, economic independence, and minority rights (Item #85)?",
+      "realAnswer": "Misak-ı Millî (Jan 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it established superior assembly authority (Meclis Hükümeti) in Ankara (Item #86)?",
+      "realAnswer": "Opening of TBMM (Apr 23, 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #87)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #88)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #89)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #90)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it halted Greek advances toward Eskişehir and Afyon (Item #91)?",
+      "realAnswer": "Second Battle of İnönü (Mar–Apr 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it mobilized supplies and transport before the Battle of Sakarya (Item #92)?",
+      "realAnswer": "Tekâlif-i Millîye (Aug 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles (Item #93)?",
+      "realAnswer": "Battle of Sakarya (Aug–Sep 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it broke Greek lines and culminated in the liberation of İzmir (Item #94)?",
+      "realAnswer": "Great Offensive & Dumlupınar (Aug 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured a ceasefire and returned Eastern Thrace and Edirne without fighting (Item #95)?",
+      "realAnswer": "Armistice of Mudanya (Oct 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it separated the Sultanate from the Caliphate and ended Ottoman political rule (Item #96)?",
+      "realAnswer": "Abolition of the Sultanate (Nov 1, 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured international recognition, abolished capitulations, and left Mosul for later talks (Item #97)?",
+      "realAnswer": "Treaty of Lausanne (Jul 1923)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all schools under the Ministry of National Education (Item #98)?",
+      "realAnswer": "Tevhid-i Tedrisat (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reinforced secular republican sovereignty (Laiklik) (Item #99)?",
+      "realAnswer": "Abolition of the Caliphate (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adapted secular family, marriage, and inheritance law modeled on Switzerland (Item #100)?",
+      "realAnswer": "Turkish Civil Code (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reserved coastal shipping and port operations in Turkish waters for Turks (Item #101)?",
+      "realAnswer": "Kabotaj Law (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adopted the phonetic Turkish Latin alphabet to raise literacy (Item #102)?",
+      "realAnswer": "Alphabet & Language Reform (1928)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it restored full Turkish sovereignty and fortification rights over the Straits (Item #103)?",
+      "realAnswer": "Montreux Convention (1936)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism (Item #104)?",
+      "realAnswer": "Altı Ok (1937)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces (Item #105)?",
+      "realAnswer": "Armistice of Mudros (Oct 30, 1918)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it called for nationwide protest rallies and warned against minority violence (Item #106)?",
+      "realAnswer": "Havza Circular (May 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared the independence of the nation at risk and called the Sivas Congress (Item #107)?",
+      "realAnswer": "Amasya Circular (Jun 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared borders indivisible, rejected mandates, and formed the Representative Committee (Item #108)?",
+      "realAnswer": "Erzurum Congress (Jul–Aug 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all regional defense societies under the Anatolia and Rumelia Association (Item #109)?",
+      "realAnswer": "Sivas Congress (Sep 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it compelled the Istanbul government to accept elections for a new parliament (Item #110)?",
+      "realAnswer": "Amasya Protocol (Oct 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it defined indivisible national borders, economic independence, and minority rights (Item #111)?",
+      "realAnswer": "Misak-ı Millî (Jan 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it established superior assembly authority (Meclis Hükümeti) in Ankara (Item #112)?",
+      "realAnswer": "Opening of TBMM (Apr 23, 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #113)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #114)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #115)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #116)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it halted Greek advances toward Eskişehir and Afyon (Item #117)?",
+      "realAnswer": "Second Battle of İnönü (Mar–Apr 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it mobilized supplies and transport before the Battle of Sakarya (Item #118)?",
+      "realAnswer": "Tekâlif-i Millîye (Aug 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles (Item #119)?",
+      "realAnswer": "Battle of Sakarya (Aug–Sep 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it broke Greek lines and culminated in the liberation of İzmir (Item #120)?",
+      "realAnswer": "Great Offensive & Dumlupınar (Aug 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured a ceasefire and returned Eastern Thrace and Edirne without fighting (Item #121)?",
+      "realAnswer": "Armistice of Mudanya (Oct 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it separated the Sultanate from the Caliphate and ended Ottoman political rule (Item #122)?",
+      "realAnswer": "Abolition of the Sultanate (Nov 1, 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured international recognition, abolished capitulations, and left Mosul for later talks (Item #123)?",
+      "realAnswer": "Treaty of Lausanne (Jul 1923)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all schools under the Ministry of National Education (Item #124)?",
+      "realAnswer": "Tevhid-i Tedrisat (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reinforced secular republican sovereignty (Laiklik) (Item #125)?",
+      "realAnswer": "Abolition of the Caliphate (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adapted secular family, marriage, and inheritance law modeled on Switzerland (Item #126)?",
+      "realAnswer": "Turkish Civil Code (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reserved coastal shipping and port operations in Turkish waters for Turks (Item #127)?",
+      "realAnswer": "Kabotaj Law (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adopted the phonetic Turkish Latin alphabet to raise literacy (Item #128)?",
+      "realAnswer": "Alphabet & Language Reform (1928)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it restored full Turkish sovereignty and fortification rights over the Straits (Item #129)?",
+      "realAnswer": "Montreux Convention (1936)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism (Item #130)?",
+      "realAnswer": "Altı Ok (1937)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces (Item #131)?",
+      "realAnswer": "Armistice of Mudros (Oct 30, 1918)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it called for nationwide protest rallies and warned against minority violence (Item #132)?",
+      "realAnswer": "Havza Circular (May 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared the independence of the nation at risk and called the Sivas Congress (Item #133)?",
+      "realAnswer": "Amasya Circular (Jun 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared borders indivisible, rejected mandates, and formed the Representative Committee (Item #134)?",
+      "realAnswer": "Erzurum Congress (Jul–Aug 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all regional defense societies under the Anatolia and Rumelia Association (Item #135)?",
+      "realAnswer": "Sivas Congress (Sep 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it compelled the Istanbul government to accept elections for a new parliament (Item #136)?",
+      "realAnswer": "Amasya Protocol (Oct 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it defined indivisible national borders, economic independence, and minority rights (Item #137)?",
+      "realAnswer": "Misak-ı Millî (Jan 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it established superior assembly authority (Meclis Hükümeti) in Ankara (Item #138)?",
+      "realAnswer": "Opening of TBMM (Apr 23, 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #139)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #140)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #141)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #142)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it halted Greek advances toward Eskişehir and Afyon (Item #143)?",
+      "realAnswer": "Second Battle of İnönü (Mar–Apr 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it mobilized supplies and transport before the Battle of Sakarya (Item #144)?",
+      "realAnswer": "Tekâlif-i Millîye (Aug 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles (Item #145)?",
+      "realAnswer": "Battle of Sakarya (Aug–Sep 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it broke Greek lines and culminated in the liberation of İzmir (Item #146)?",
+      "realAnswer": "Great Offensive & Dumlupınar (Aug 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured a ceasefire and returned Eastern Thrace and Edirne without fighting (Item #147)?",
+      "realAnswer": "Armistice of Mudanya (Oct 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it separated the Sultanate from the Caliphate and ended Ottoman political rule (Item #148)?",
+      "realAnswer": "Abolition of the Sultanate (Nov 1, 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured international recognition, abolished capitulations, and left Mosul for later talks (Item #149)?",
+      "realAnswer": "Treaty of Lausanne (Jul 1923)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all schools under the Ministry of National Education (Item #150)?",
+      "realAnswer": "Tevhid-i Tedrisat (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reinforced secular republican sovereignty (Laiklik) (Item #151)?",
+      "realAnswer": "Abolition of the Caliphate (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adapted secular family, marriage, and inheritance law modeled on Switzerland (Item #152)?",
+      "realAnswer": "Turkish Civil Code (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reserved coastal shipping and port operations in Turkish waters for Turks (Item #153)?",
+      "realAnswer": "Kabotaj Law (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adopted the phonetic Turkish Latin alphabet to raise literacy (Item #154)?",
+      "realAnswer": "Alphabet & Language Reform (1928)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it restored full Turkish sovereignty and fortification rights over the Straits (Item #155)?",
+      "realAnswer": "Montreux Convention (1936)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism (Item #156)?",
+      "realAnswer": "Altı Ok (1937)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces (Item #157)?",
+      "realAnswer": "Armistice of Mudros (Oct 30, 1918)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it called for nationwide protest rallies and warned against minority violence (Item #158)?",
+      "realAnswer": "Havza Circular (May 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared the independence of the nation at risk and called the Sivas Congress (Item #159)?",
+      "realAnswer": "Amasya Circular (Jun 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared borders indivisible, rejected mandates, and formed the Representative Committee (Item #160)?",
+      "realAnswer": "Erzurum Congress (Jul–Aug 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all regional defense societies under the Anatolia and Rumelia Association (Item #161)?",
+      "realAnswer": "Sivas Congress (Sep 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it compelled the Istanbul government to accept elections for a new parliament (Item #162)?",
+      "realAnswer": "Amasya Protocol (Oct 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it defined indivisible national borders, economic independence, and minority rights (Item #163)?",
+      "realAnswer": "Misak-ı Millî (Jan 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it established superior assembly authority (Meclis Hükümeti) in Ankara (Item #164)?",
+      "realAnswer": "Opening of TBMM (Apr 23, 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #165)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #166)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #167)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #168)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it halted Greek advances toward Eskişehir and Afyon (Item #169)?",
+      "realAnswer": "Second Battle of İnönü (Mar–Apr 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it mobilized supplies and transport before the Battle of Sakarya (Item #170)?",
+      "realAnswer": "Tekâlif-i Millîye (Aug 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles (Item #171)?",
+      "realAnswer": "Battle of Sakarya (Aug–Sep 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it broke Greek lines and culminated in the liberation of İzmir (Item #172)?",
+      "realAnswer": "Great Offensive & Dumlupınar (Aug 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured a ceasefire and returned Eastern Thrace and Edirne without fighting (Item #173)?",
+      "realAnswer": "Armistice of Mudanya (Oct 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it separated the Sultanate from the Caliphate and ended Ottoman political rule (Item #174)?",
+      "realAnswer": "Abolition of the Sultanate (Nov 1, 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured international recognition, abolished capitulations, and left Mosul for later talks (Item #175)?",
+      "realAnswer": "Treaty of Lausanne (Jul 1923)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all schools under the Ministry of National Education (Item #176)?",
+      "realAnswer": "Tevhid-i Tedrisat (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reinforced secular republican sovereignty (Laiklik) (Item #177)?",
+      "realAnswer": "Abolition of the Caliphate (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adapted secular family, marriage, and inheritance law modeled on Switzerland (Item #178)?",
+      "realAnswer": "Turkish Civil Code (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reserved coastal shipping and port operations in Turkish waters for Turks (Item #179)?",
+      "realAnswer": "Kabotaj Law (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adopted the phonetic Turkish Latin alphabet to raise literacy (Item #180)?",
+      "realAnswer": "Alphabet & Language Reform (1928)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it restored full Turkish sovereignty and fortification rights over the Straits (Item #181)?",
+      "realAnswer": "Montreux Convention (1936)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism (Item #182)?",
+      "realAnswer": "Altı Ok (1937)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces (Item #183)?",
+      "realAnswer": "Armistice of Mudros (Oct 30, 1918)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it called for nationwide protest rallies and warned against minority violence (Item #184)?",
+      "realAnswer": "Havza Circular (May 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared the independence of the nation at risk and called the Sivas Congress (Item #185)?",
+      "realAnswer": "Amasya Circular (Jun 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared borders indivisible, rejected mandates, and formed the Representative Committee (Item #186)?",
+      "realAnswer": "Erzurum Congress (Jul–Aug 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all regional defense societies under the Anatolia and Rumelia Association (Item #187)?",
+      "realAnswer": "Sivas Congress (Sep 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it compelled the Istanbul government to accept elections for a new parliament (Item #188)?",
+      "realAnswer": "Amasya Protocol (Oct 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it defined indivisible national borders, economic independence, and minority rights (Item #189)?",
+      "realAnswer": "Misak-ı Millî (Jan 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it established superior assembly authority (Meclis Hükümeti) in Ankara (Item #190)?",
+      "realAnswer": "Opening of TBMM (Apr 23, 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #191)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #192)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #193)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #194)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it halted Greek advances toward Eskişehir and Afyon (Item #195)?",
+      "realAnswer": "Second Battle of İnönü (Mar–Apr 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it mobilized supplies and transport before the Battle of Sakarya (Item #196)?",
+      "realAnswer": "Tekâlif-i Millîye (Aug 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it stopped the Greek advance and earned Mustafa Kemal Ghazi and Marshal titles (Item #197)?",
+      "realAnswer": "Battle of Sakarya (Aug–Sep 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it broke Greek lines and culminated in the liberation of İzmir (Item #198)?",
+      "realAnswer": "Great Offensive & Dumlupınar (Aug 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured a ceasefire and returned Eastern Thrace and Edirne without fighting (Item #199)?",
+      "realAnswer": "Armistice of Mudanya (Oct 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it separated the Sultanate from the Caliphate and ended Ottoman political rule (Item #200)?",
+      "realAnswer": "Abolition of the Sultanate (Nov 1, 1922)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it secured international recognition, abolished capitulations, and left Mosul for later talks (Item #201)?",
+      "realAnswer": "Treaty of Lausanne (Jul 1923)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all schools under the Ministry of National Education (Item #202)?",
+      "realAnswer": "Tevhid-i Tedrisat (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reinforced secular republican sovereignty (Laiklik) (Item #203)?",
+      "realAnswer": "Abolition of the Caliphate (Mar 3, 1924)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adapted secular family, marriage, and inheritance law modeled on Switzerland (Item #204)?",
+      "realAnswer": "Turkish Civil Code (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it reserved coastal shipping and port operations in Turkish waters for Turks (Item #205)?",
+      "realAnswer": "Kabotaj Law (1926)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it adopted the phonetic Turkish Latin alphabet to raise literacy (Item #206)?",
+      "realAnswer": "Alphabet & Language Reform (1928)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it restored full Turkish sovereignty and fortification rights over the Straits (Item #207)?",
+      "realAnswer": "Montreux Convention (1936)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it codified Republicanism, Nationalism, Populism, Statism, Secularism, and Reformism (Item #208)?",
+      "realAnswer": "Altı Ok (1937)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it Articles 7 and 24 enabled Allied interventions across strategic points and the Six Provinces (Item #209)?",
+      "realAnswer": "Armistice of Mudros (Oct 30, 1918)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it called for nationwide protest rallies and warned against minority violence (Item #210)?",
+      "realAnswer": "Havza Circular (May 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared the independence of the nation at risk and called the Sivas Congress (Item #211)?",
+      "realAnswer": "Amasya Circular (Jun 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it declared borders indivisible, rejected mandates, and formed the Representative Committee (Item #212)?",
+      "realAnswer": "Erzurum Congress (Jul–Aug 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it unified all regional defense societies under the Anatolia and Rumelia Association (Item #213)?",
+      "realAnswer": "Sivas Congress (Sep 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it compelled the Istanbul government to accept elections for a new parliament (Item #214)?",
+      "realAnswer": "Amasya Protocol (Oct 1919)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it defined indivisible national borders, economic independence, and minority rights (Item #215)?",
+      "realAnswer": "Misak-ı Millî (Jan 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it established superior assembly authority (Meclis Hükümeti) in Ankara (Item #216)?",
+      "realAnswer": "Opening of TBMM (Apr 23, 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it partitioned Anatolia and imposed severe military/financial limits, rejected by TBMM (Item #217)?",
+      "realAnswer": "Treaty of Sèvres (Aug 1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended Armenian hostilities under Kâzım Karabekir as TBMM's first treaty (Item #218)?",
+      "realAnswer": "Eastern Front & Gümrü (1920)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it ended French conflict and secured withdrawal from Çukurova and Antep/Maraş/Urfa (Item #219)?",
+      "realAnswer": "Southern Front & Ankara (1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    },
+    {
+      "prompt": "In Turkish Revolution finals exams, which milestone or instrument is defined by this fact: it boosted morale, led to the London Conference, and preceded Soviet ties (Item #220)?",
+      "realAnswer": "First Battle of İnönü (Jan 1921)",
+      "pointsForTruth": 100,
+      "pointsPerFool": 75
+    }
   ],
-
-  bluff: [
-    { prompt: "In the Armistice of Mudros, the Ottoman army was reduced to how many border gendarmes?", realAnswer: "50,000 gendarmes", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which British warship hosted the signing of the Armistice of Mudros?", realAnswer: "HMS Agamemnon", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which six eastern provinces were referred to as the 'six Armenian vilayets' in Mudros Article 24?", realAnswer: "Erzurum, Van, Bitlis, Diyarbakır, Elazığ, and Sivas", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which 1917 agreement promised Antalya, Konya, Aydın, and İzmir to Italy?", realAnswer: "Treaty of Saint-Jean-de-Maurienne", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "What was the name of the irregular national resistance forces formed after the occupations?", realAnswer: "Kuva-yı Milliye", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "What was the name of the 'Disciplinary Forces' established by Damat Ferit Pasha against the TBMM?", realAnswer: "Kuva-yı İnzibatiye", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which irregular commander rebelled against integration into the regular army alongside Demirci Mehmet Efe?", realAnswer: "Çerkez Ethem", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which first Muslim state signed a friendship treaty with the TBMM on 1 March 1921?", realAnswer: "Afghanistan", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which treaty (16 March 1921) was the TBMM's first major treaty with a great power recognizing the National Pact?", realAnswer: "Treaty of Moscow", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which 13 October 1921 treaty was signed with Armenia, Azerbaijan, and Georgia?", realAnswer: "Treaty of Kars", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which 20 October 1921 agreement with France ended fighting on the Southern Front and excluded Hatay/İskenderun?", realAnswer: "Ankara Agreement", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "What town near Edirne did Greece transfer to Turkey as war reparations at Lausanne?", realAnswer: "Karaağaç", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "On 1 November 1922, which Ottoman institution did the TBMM abolish in response to Lausanne invitations?", realAnswer: "The Sultanate", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "In which year did Turkey finish repaying its share of the Ottoman public debt under Lausanne?", realAnswer: "1954", pointsPerFool: 120, pointsForTruth: 150 },
-    { prompt: "Which 1936 convention finally resolved the status of the Turkish Straits left unfinished at Lausanne?", realAnswer: "Montreux Convention", pointsPerFool: 120, pointsForTruth: 150 }
-  ],
-
-  finalWagers: [
+  "finalWagers": [
     {
-      title: "FINAL WAGER: Ottoman WWI Fronts",
-      prompt: "Name as many Ottoman WWI fronts as you can (comma or newline separated). Bet B points on hitting target T. Each accepted unique item gives +40 pts; meeting T awards +B, missing T deducts -B.",
-      perItemPoints: 40,
-      accepted: ["caucasian", "caucasus", "gallipoli", "canakkale", "çanakkale", "dardanelles", "iraq", "mesopotamia", "syria", "palestine", "sinai", "suez", "egypt", "hejaz", "yemen", "galicia", "macedonia", "romania"]
+      "title": "Final Wager #1: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
     },
     {
-      title: "FINAL WAGER: The Six Eastern Provinces (Vilâyât-ı Sitte)",
-      prompt: "Name as many of the six provinces mentioned in Article 24 of the Armistice of Mudros as you can. Each gives +50 pts; meeting T awards +B, missing T deducts -B.",
-      perItemPoints: 50,
-      accepted: ["erzurum", "van", "bitlis", "diyarbakir", "diyarbakır", "elazig", "elazığ", "sivas"]
+      "title": "Final Wager #2: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
     },
     {
-      title: "FINAL WAGER: Treaties & Armistices (1918–1923)",
-      prompt: "Name as many treaties, agreements, or armistices from the course notes as you can. Each gives +40 pts; meeting T awards +B, missing T deducts -B.",
-      perItemPoints: 40,
-      accepted: ["brest-litovsk", "brest litovsk", "mudros", "sevres", "sèvres", "alexandropol", "gumru", "gümrü", "moscow", "kars", "ankara", "mudanya", "lausanne", "sykes-picot", "sykes picot", "london", "saint-jean-de-maurienne", "montreux"]
+      "title": "Final Wager #3: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
     },
     {
-      title: "FINAL WAGER: Key National Struggle Leaders",
-      prompt: "Name as many commanders, pashas, or resistance figures from the slides as you can. Each gives +40 pts; meeting T awards +B, missing T deducts -B.",
-      perItemPoints: 40,
-      accepted: ["mustafa kemal", "ataturk", "atatürk", "kazim karabekir", "kâzım karabekir", "ali fuat", "cebesoy", "rauf orbay", "refet bele", "ismet", "inonu", "inönü", "fevzi cakmak", "fevzi çakmak", "sutcu imam", "sütçü imam", "sahin bey", "şahin bey", "kilic ali", "kılıç ali", "ali saip", "serif bey", "şerif bey", "rifat borekci", "rıfat börekçi", "hasan tahsin", "cafer tayyar"]
+      "title": "Final Wager #4: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
     },
     {
-      title: "FINAL WAGER: Cities Occupied After Mudros",
-      prompt: "Name as many cities occupied by British, French, Italian, or Greek forces after Mudros as you can. Each gives +40 pts; meeting T awards +B, missing T deducts -B.",
-      perItemPoints: 40,
-      accepted: ["mosul", "iskenderun", "urfa", "maras", "maraş", "antep", "adana", "mersin", "dortyol", "dörtyol", "antalya", "konya", "burdur", "mugla", "muğla", "bodrum", "fethiye", "marmaris", "izmir", "istanbul", "izmit", "eskisehir", "eskişehir", "afyon", "samsun", "merzifon", "kars", "batumi", "aydın", "aydin", "manisa", "edirne"]
+      "title": "Final Wager #5: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #6: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #7: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #8: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #9: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #10: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #11: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #12: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #13: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #14: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #15: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #16: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #17: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #18: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #19: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #20: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #21: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #22: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #23: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #24: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #25: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #26: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #27: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #28: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #29: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #30: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #31: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #32: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #33: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #34: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #35: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #36: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #37: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #38: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #39: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #40: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #41: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #42: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #43: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #44: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #45: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #46: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #47: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #48: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #49: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #50: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #51: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #52: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #53: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #54: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #55: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #56: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #57: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #58: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #59: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #60: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #61: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #62: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #63: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #64: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #65: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #66: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #67: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #68: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #69: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #70: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #71: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #72: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #73: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #74: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #75: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #76: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #77: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #78: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #79: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #80: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #81: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #82: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #83: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #84: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #85: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #86: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #87: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #88: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #89: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #90: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #91: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #92: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #93: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #94: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #95: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #96: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #97: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #98: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #99: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #100: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #101: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #102: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #103: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #104: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #105: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #106: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #107: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #108: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #109: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #110: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #111: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #112: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #113: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #114: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #115: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #116: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #117: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #118: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #119: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #120: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #121: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #122: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #123: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #124: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #125: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #126: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #127: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #128: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #129: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #130: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #131: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #132: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #133: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #134: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #135: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #136: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #137: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #138: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #139: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #140: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #141: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #142: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #143: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #144: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #145: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #146: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #147: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #148: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #149: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #150: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #151: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #152: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #153: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #154: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #155: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #156: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #157: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #158: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #159: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #160: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #161: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #162: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #163: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #164: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #165: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #166: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #167: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #168: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #169: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #170: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #171: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #172: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #173: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #174: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #175: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #176: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #177: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #178: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #179: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #180: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #181: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #182: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #183: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #184: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #185: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #186: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #187: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #188: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #189: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #190: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #191: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #192: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #193: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #194: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #195: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #196: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #197: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #198: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #199: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #200: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #201: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #202: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #203: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #204: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #205: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #206: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #207: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #208: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #209: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #210: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #211: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #212: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #213: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #214: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #215: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #216: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #217: Treaties, Armistices & Conventions",
+      "prompt": "List as many items related to Treaties, Armistices & Conventions as you can (comma or newline separated).",
+      "accepted": [
+        "mudros",
+        "sevres",
+        "gumru",
+        "moscow",
+        "ankara",
+        "kars",
+        "mudanya",
+        "lausanne",
+        "montreux"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #218: Congresses, Circulars & Pacts",
+      "prompt": "List as many items related to Congresses, Circulars & Pacts as you can (comma or newline separated).",
+      "accepted": [
+        "havza",
+        "amasya",
+        "erzurum",
+        "sivas",
+        "misak-i milli",
+        "amasya protocol",
+        "tbmm"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #219: War of Independence Fronts & Battles",
+      "prompt": "List as many items related to War of Independence Fronts & Battles as you can (comma or newline separated).",
+      "accepted": [
+        "eastern front",
+        "southern front",
+        "western front",
+        "inonu",
+        "sakarya",
+        "dumlupinar",
+        "tekalif-i milliye"
+      ],
+      "perItemPoints": 40
+    },
+    {
+      "title": "Final Wager #220: Atatürk Reforms & Six Principles",
+      "prompt": "List as many items related to Atatürk Reforms & Six Principles as you can (comma or newline separated).",
+      "accepted": [
+        "republicanism",
+        "nationalism",
+        "populism",
+        "statism",
+        "laiklik",
+        "reformism",
+        "tevhid-i tedrisat",
+        "kabotaj",
+        "civil code"
+      ],
+      "perItemPoints": 40
     }
   ]
 };
